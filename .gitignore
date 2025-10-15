@@ -1,1 +1,27 @@
-(empty)
+```
+# Compiled files
+*.hs-boot
+*.hi
+*.o
+*.dyn_o
+
+# Build artifacts
+dist/
+dist-newstyle/
+cabal-dist/
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
