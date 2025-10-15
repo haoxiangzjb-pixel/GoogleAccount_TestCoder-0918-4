@@ -1,35 +1,32 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dylib
+*.jl.dll
+*.jl.lib
+*.jl.a
+*.jl.obj
+*.jl.out
 
-# Dependencies
-target/
-lib_managed/
-project/target/
+# Julia build artifacts
+.julia/
+__pycache__/
+*.snoop
 
-# Logs and temp files
-*.log
+# Julia package manager
+.julia/packages/
+.julia/compiled/
+.julia/logs/
+
+# Julia temporary files
+temp_*.jl
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Scala specific
-*.tasty
-*.jar
-META-INF/
+# System files
+.DS_Store
+Thumbs.db
 ```
