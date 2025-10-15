@@ -1,1 +1,14 @@
-Nothing should be ignored based on the provided file changes. The added file 'MyPlayerController.cpp' is a source code file that should be tracked in version control.
+```
+# VBA specific ignores
+*.bas~
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
