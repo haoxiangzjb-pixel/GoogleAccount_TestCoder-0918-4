@@ -1,27 +1,36 @@
-```powershell
-# PowerShell modules and profiles
-Modules/
-Profiles/
-
-# PowerShell session states
-*.psm1~
-*.psd1~
-*.ps1xml~
-
-# Temporary files
-*.tmp
-*.temp
-*.log
-
-# Environment specific
-*.env
-*.env.local
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-Wait, let me reconsider - the files added are just PowerShell scripts (.ps1 files), which are source code files. There are no build artifacts, dependencies, or temporary files in the change list that would require ignoring.
+# Dependencies
+lib/
+obj/
+*.ali
 
-(empty - output nothing)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+build/
+dist/
+target/
+```
