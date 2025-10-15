@@ -1,1 +1,40 @@
-Nothing to ignore - the change list contains only a source code file (.scala) and no build artifacts, dependencies, or temporary files.
+```julia
+# Compiled and build artifacts
+*.ji
+*.o
+*.so
+*.dll
+*.exe
+
+# Dependencies and packages
+.julia/
+*.jl.c
+*.jl.o
+*.jl.so
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution
+dist/
+build/
+target/
+```
