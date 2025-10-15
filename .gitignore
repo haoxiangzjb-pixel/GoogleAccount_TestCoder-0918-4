@@ -1,53 +1,25 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
 *.swp
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-.env.
+*.env.*
 
-# Editors
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution artifacts
-dist/
-build/
-target/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Go
-*.exe
-*.dll
-*.so
-*.dylib
-*.test
-*.prof
-
-# Archives
+# Compressed files
 *.zip
 *.gz
 *.tar
