@@ -1,5 +1,1 @@
-```
-# PowerShell modules and packages
-*.ps1
-packages-*.deb
-```
+Nothing should be ignored based on the provided file changes. The added file '692ic4qael.py' is a Python source code file that should be tracked in version control.
