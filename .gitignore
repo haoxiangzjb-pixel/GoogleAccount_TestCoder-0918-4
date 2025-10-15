@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The only added file is `circle_area.lua`, which is a source code file and should not be ignored.
+```
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
