@@ -4,13 +4,19 @@
 *.obj
 *.out
 
-# Editors
-*.swp
-*.swo
+# Dependencies
+vendor/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temp files
 *.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.
 ```
