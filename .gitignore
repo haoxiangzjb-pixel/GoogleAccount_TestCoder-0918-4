@@ -1,20 +1,23 @@
 ```
-# Compiled files
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.exe
-*.out
+# Groovy build artifacts
+*.class
+build/
+target/
 
-# Build artifacts
-_build/
-_dbuild/
-*.native
-*.byte
+# Dependencies
+.gradle/
+lib/
 
-# Editor/IDE files
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
 *.swp
@@ -24,16 +27,45 @@ _dbuild/
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Environment
+# Python (if Python project)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+.eggs/
+dist/
+*.dist-info/
+*.egg
+.venv/
+venv/
 .env
 .env.local
 *.env.*
+
+# Node.js (if Node.js project)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+*.min.js
+*.min.css
+
+# Java (if Java project)
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+!filter_closure_1760555792_37.groovy
 ```
