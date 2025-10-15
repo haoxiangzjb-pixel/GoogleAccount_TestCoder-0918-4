@@ -1,31 +1,3 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(focus-input-directive.vue is a source file, no build artifacts, dependencies, or temp files in the changes)
 
-# Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
-```
+(empty - output nothing)
