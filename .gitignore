@@ -1,7 +1,17 @@
-```bash
-# Script backup files
-*.sh.bak
-*~
+```
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.o
+*.obj
+*.out
+
+# Dependencies
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -16,8 +26,15 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# OS files
 .DS_Store
 Thumbs.db
 ```
