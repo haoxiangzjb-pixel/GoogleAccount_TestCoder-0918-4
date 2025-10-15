@@ -1,3 +1,36 @@
-Nothing should be ignored in this case, as the added file `test_reverse_string_abc123.py` is a source code file that should be tracked in the repository. The file change list contains only a Python source file, which falls under the category of files that should be included (not ignored) according to the rules.
+```
+# Compiled MATLAB files
+*.mex*
+*.mat
+*.fig
+*.p
 
-Therefore, the output is empty.
+# MATLAB cache and temporary files
+*.tmp
+*.log
+@*/
+
+# Build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Backup files
+*~
+\#*\#
+```
