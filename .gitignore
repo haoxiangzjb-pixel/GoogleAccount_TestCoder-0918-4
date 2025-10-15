@@ -1,32 +1,5 @@
-```
-# Julia specific
-*.ji
-*.jl.c
-*.jl.o
-*.jl.so
-*.jl.dylib
-*.jl.dll
-*.jl.lib
-*.jl.a
-*.jl.obj
-*.jl.out
+(filterStrings.kt is a source file, so no .gitignore rules needed)
 
-# Julia build artifacts
-.julia/
-__pycache__/
-*.snoop
+```kotlin
 
-# Julia package manager
-.julia/packages/
-.julia/compiled/
-.julia/logs/
-
-# Julia temporary files
-temp_*.jl
-*.tmp
-*.swp
-
-# System files
-.DS_Store
-Thumbs.db
 ```
