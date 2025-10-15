@@ -1,16 +1,4 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Editors
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Temp files
-*.tmp
+*.ml
 ```
