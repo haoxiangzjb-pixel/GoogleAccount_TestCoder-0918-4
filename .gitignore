@@ -1,7 +1,5 @@
-```
-# Temp files
-*.tmp
-*XXXXXX*
-random_makefile_*
+(user_mutation.graphql is a source file, so no ignores needed)
+
+```graphql
 
 ```
