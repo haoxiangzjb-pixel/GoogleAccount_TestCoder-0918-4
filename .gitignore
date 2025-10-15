@@ -1,7 +1,30 @@
 ```
-# Temp files
-*.tmp
-*XXXXXX*
-random_makefile_*
+# Compiled and build artifacts
+*.beam
+*.ez
+ebin/
+_build/
 
+# Dependencies
+deps/
+*.lock
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Coverage
+cover/
+.coverage
 ```
