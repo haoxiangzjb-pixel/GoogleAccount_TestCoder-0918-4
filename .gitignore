@@ -1,24 +1,19 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.p6c
-*.nqp
+# XML files (likely build artifacts or temporary files)
+*.xml
 
-# Dependencies
-lib/
-blib/
-pm-to-blib/
-
-# Logs and temp files
-*.log
+# General temp files
 *.tmp
-*.swp
+*.temp
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs
+*.log
 
 # System files
 .DS_Store
