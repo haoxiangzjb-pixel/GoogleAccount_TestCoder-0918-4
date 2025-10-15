@@ -1,24 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# R plots and generated images
+Rplots.pdf
+*.png
 
-# Dependencies
-.nimble/
-nimcache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
+# R build artifacts
+.Rhistory
+.RData
 ```
