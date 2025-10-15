@@ -1,3 +1,5 @@
-(ansible_task_K4Fb.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
-
-(empty — output nothing)
+```
+# Temporary files
+*.mk
+tmp.*.mk
+```
