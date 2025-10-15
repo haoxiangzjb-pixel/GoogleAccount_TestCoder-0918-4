@@ -1,53 +1,25 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Kubernetes/OpenShift
+*.yaml
+*.yml
 
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
+# If this is a Kubernetes manifest project, you might want to ignore
+# generated or temporary files, but for now only ignoring common temp files
 *.tmp
-*.swp
+*.log
 
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Distribution artifacts
-dist/
-build/
-target/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Go
-*.exe
-*.dll
-*.so
-*.dylib
-*.test
-*.prof
-
-# Archives
+# Compressed files
 *.zip
 *.gz
 *.tar
