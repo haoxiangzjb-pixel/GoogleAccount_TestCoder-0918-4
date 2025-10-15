@@ -1,18 +1,21 @@
 ```
-# Temporary shell scripts
-*_*.sh
+# Compiled and build artifacts
+*.php~
 
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE files
 *.swp
+*.swo
+*.tmp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
+
+# Backup files
+*~
+.#*
 ```
