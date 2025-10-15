@@ -1,38 +1,8 @@
 ```
-# Dart/Flutter build artifacts
-.dart_tool/
-.build/
-dist/
-*.dart.js
-*.js
-*.map
+# Backup files
+*.bak
+*.backup
 
-# Dependencies
-.pub/
-.venv/
-venv/
-node_modules/
-
-# IDE files
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-*.coverage
-
-# Temp files
-*.tmp
-.DS_Store
-Thumbs.db
+# Shell script backups
+backup_script.sh
 ```
