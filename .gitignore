@@ -1,42 +1,14 @@
 ```
-# Dependencies and packages
-packages-microsoft-prod.deb
-
-# Processed/output files
-processed_numbers_73547.txt
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
+#Temp files
 *.tmp
+*.temp
+tmp.*
+
+#Editor/IDE files
 *.swp
+*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
+#System files
 .DS_Store
 Thumbs.db
 ```
