@@ -1,1 +1,26 @@
-Nothing to ignore - the change list contains only a source code file (.scala) and no build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.p6c
+*.nqp
+
+# Dependencies
+lib/
+blib/
+pm-to-blib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
