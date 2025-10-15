@@ -1,1 +1,35 @@
-Nothing should be ignored based on the provided file changes. The added file 'MyPlayerController.cpp' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+
+# Dependencies
+target/
+lib_managed/
+project/target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Scala specific
+*.tasty
+*.jar
+META-INF/
+```
