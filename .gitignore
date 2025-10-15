@@ -1,1 +1,27 @@
-Nothing should be ignored based on the provided file changes, as they only contain Python source files (.py) without any build artifacts, dependencies, or temporary files.
+```powershell
+# PowerShell modules and profiles
+Modules/
+Profiles/
+
+# PowerShell session states
+*.psm1~
+*.psd1~
+*.ps1xml~
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment specific
+*.env
+*.env.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
+
+Wait, let me reconsider - the files added are just PowerShell scripts (.ps1 files), which are source code files. There are no build artifacts, dependencies, or temporary files in the change list that would require ignoring.
+
+(empty - output nothing)
