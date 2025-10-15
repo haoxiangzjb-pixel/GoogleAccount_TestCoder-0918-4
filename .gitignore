@@ -1,3 +1,9 @@
-(date-format.pipe.ts is a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Configuration files
+*.ini
 
-(empty — output nothing)
+# Environment files
+.env
+.env.local
+*.env.*
+```
