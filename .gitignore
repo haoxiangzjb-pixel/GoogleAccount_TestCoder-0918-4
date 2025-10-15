@@ -1,4 +1,12 @@
 ```
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present
+#Temp files
+*.tmp
+*.swp
+*.swo
+
+#Shell scripts
+tmp*.sh
+
+#Logs
+*.log
 ```
