@@ -1,8 +1,4 @@
-```
-# Compiled and build artifacts
-*.js
-*.min.js
-*.bundle.js
-dist/
-build/
+```toml
+# Configuration file
+VJy7AhbZkrME.toml
 ```
