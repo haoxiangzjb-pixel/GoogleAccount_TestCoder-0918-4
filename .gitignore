@@ -1,40 +1,7 @@
-```julia
-# Compiled and build artifacts
-*.ji
-*.o
-*.so
-*.dll
-*.exe
-
-# Dependencies and packages
-.julia/
-*.jl.c
-*.jl.o
-*.jl.so
-
-# Logs and temp files
-*.log
+```
+# Temporary files
 *.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution
-dist/
-build/
-target/
+# Generated files
+*_*.json
 ```
