@@ -1,34 +1,16 @@
 ```
-# Deployment files
-*.yaml
-*.yml
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Compiled and build artifacts
+*.js
 
 # Dependencies
 node_modules/
-.pnpm-store/
-.npm/
-.yarn/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.sublime-project
-*.sublime-workspace
-
-# OS
-.DS_Store
-Thumbs.db
 ```
