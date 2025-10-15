@@ -1,26 +1,22 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
+# Compiled and build artifacts
+*.beam
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
+
+# Erlang/Elixir specific
+ebin/
+_build/
+erl_crash.dump
 
 # Dependencies
-zig-*/
+rebar3/
+.rebar3/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
