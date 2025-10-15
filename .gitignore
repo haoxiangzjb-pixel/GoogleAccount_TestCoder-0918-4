@@ -1,1 +1,10 @@
-Nothing should be ignored based on the provided file changes. The added file 'MyPlayerController.cpp' is a source code file that should be tracked in version control.
+```
+# JSON response files
+*.json
+
+# Temp files
+*.tmp
+
+# Logs
+*.log
+```
