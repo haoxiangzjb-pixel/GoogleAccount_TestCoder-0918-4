@@ -1,1 +1,34 @@
-Nothing should be ignored - both files are MATLAB source files (.m) which are source code and should be tracked in version control.
+```
+# Deployment files
+*.yaml
+*.yml
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+
+# Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+```
