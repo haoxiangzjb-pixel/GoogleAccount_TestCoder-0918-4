@@ -1,4 +1,39 @@
 ```
-# CI/CD
-.github/workflows/
+# Compiled and build artifacts
+*.vcd
+*.o
+*.obj
+*.bin
+*.out
+*.elf
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Simulation and synthesis tools
+*.vvp
+*.fst
+*.ghw
+work/
+**/*.log
+**/*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
