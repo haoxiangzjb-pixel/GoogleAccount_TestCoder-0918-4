@@ -1,36 +1,28 @@
 ```
-# Compiled files
+# Compiled Haskell files
+*.hi
 *.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.dyn_hi
+*.dyn_o
 
-# Dependencies
-lib/
-obj/
-*.ali
+# Haskell build artifacts
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# IDE and editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Build artifacts
-build/
-dist/
-target/
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
