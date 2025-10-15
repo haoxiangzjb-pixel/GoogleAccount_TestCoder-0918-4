@@ -1,15 +1,16 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.p6c
-*.nqp
+*.class
+*.o
+*.obj
+*.out
 
 # Dependencies
-lib/
-blib/
-pm-to-blib/
+target/
+lib_managed/
+project/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
@@ -23,4 +24,9 @@ pm-to-blib/
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
