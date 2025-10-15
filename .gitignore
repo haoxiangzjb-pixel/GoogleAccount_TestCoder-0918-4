@@ -1,29 +1,24 @@
 ```
-# Compiled Haskell files
-*.hi
+# Compiled and build artifacts
+*.beam
+*.app
 *.o
-*.hs~
+*.obj
 
 # Dependencies
-.cabal-sandbox/
-cabal-dev/
-dist/
-dist-newstyle/
-.stack-work/
+deps/
+_build/
+ebin/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# Erlang-specific
+erl_crash.dump
 ```
