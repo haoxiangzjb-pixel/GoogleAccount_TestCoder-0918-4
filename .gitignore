@@ -2,15 +2,11 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.hi
-*.chi
-*.chs
+*.out
 
 # Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
-.stack-work/
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -24,16 +20,5 @@ dist-newstyle/
 # Environment
 .env
 .env.local
-*.env.*
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.gcda
-*.gcno
-
-# System files
-.DS_Store
-Thumbs.db
+.env.*
 ```
