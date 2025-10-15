@@ -1,4 +1,47 @@
 ```
-# Compiled and build artifacts
-*.ml
+# Compiled files
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+target/
+build/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
 ```
