@@ -1,5 +1,33 @@
-(car_info_x9m2.dart is a source code file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.mlc
+*.cmi
+*.cmo
+*.cmx
+*.o
+*.obj
 
-```dart
+# Dependencies
+.opam/
+_dune/
+esy.lock/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.out
+*.a
+*.so
+*.dylib
+*.dll
 ```
