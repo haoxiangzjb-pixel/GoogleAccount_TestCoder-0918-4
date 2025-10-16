@@ -1,9 +1,21 @@
 ```
-# Compiled and build artifacts
-*.js
+# Compiled files
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.o
+*.obj
+
+# Build artifacts
+nimcache/
+build/
+dist/
 
 # Dependencies
-node_modules/
+.nimble/
+nimbledeps/
 
 # Logs and temp files
 *.log
@@ -13,4 +25,20 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
