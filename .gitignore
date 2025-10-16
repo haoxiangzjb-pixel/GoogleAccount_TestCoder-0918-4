@@ -1,1 +1,36 @@
-Nothing needs to be ignored in this case. The change list contains only a single Swift source file (Point_f2e9a1f1cfc29efd.swift), which is a source code file and should not be ignored. There are no build artifacts, dependencies, temporary files, or other items that require ignoring.
+```r
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+
+# Compiled files
+*.o
+*.so
+*.dll
+*.dylib
+
+# Dependencies
+library/
+lib/
+
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+
+# Environment and temp files
+.Renviron
+.Rprofile
+*.tmp
+*~
+
+# Package management
+.packrat/
+renv/
+```
