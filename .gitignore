@@ -2,16 +2,12 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.smod
-*.exe
+*.out
 
-# Dependencies and build directories
-build/
-dist/
-*.so
-*.dll
-*.a
+# Assembly-specific
+*.lst
+*.bin
+*.hex
 
 # Logs and temp files
 *.log
@@ -21,20 +17,8 @@ dist/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
