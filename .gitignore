@@ -1,7 +1,38 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
+
+# Dependencies
+lib_managed/
+project/
+.mypy_cache/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
 *.tmp
 
-# Generated files
-*_*.json
+# Environment
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 ```
