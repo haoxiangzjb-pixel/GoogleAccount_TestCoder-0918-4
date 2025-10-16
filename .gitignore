@@ -1,17 +1,13 @@
 ```
-# Compiled files
+# Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-lib/
-obj/
-*.ali
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
@@ -21,16 +17,10 @@ obj/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build artifacts
-build/
-dist/
-target/
 ```
