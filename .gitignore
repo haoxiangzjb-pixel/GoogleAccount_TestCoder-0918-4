@@ -1,15 +1,15 @@
-```fsharp
+```
 # Compiled and build artifacts
+*.class
+*.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
-*.o
 
 # Dependencies
-node_modules/
 venv/
 .venv/
 __pycache__/
@@ -32,11 +32,32 @@ target/
 .vscode/
 .idea/
 
-# Build directories
-dist/
-build/
-
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
