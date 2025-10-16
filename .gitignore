@@ -1,1 +1,18 @@
-Nothing should be ignored since only a source code file (.kt) was added.
+```
+#Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+
+#Editors
+.vscode/
+.idea/
+
+#Crystalline related
+.cr
+```
