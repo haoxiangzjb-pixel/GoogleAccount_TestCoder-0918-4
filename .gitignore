@@ -1,16 +1,1 @@
-```
-# Compiled and build artifacts
-*.js
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a Vue source file (.vue) which is a source code file that should be tracked in version control.
