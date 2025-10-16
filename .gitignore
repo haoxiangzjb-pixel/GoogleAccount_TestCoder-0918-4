@@ -1,36 +1,11 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Script files
+*.sh
 
-# Virtual environments
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+# Temp files
+*.tmp
+*.swp
 
 # Logs
 *.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
