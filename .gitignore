@@ -1,23 +1,71 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# XML files that might be generated/config files
+*.xml
 
-# Logs and temp files
+# If these are config files, preserve them, but if they're generated, ignore them
+# Based on the names, these appear to be config files that should likely be versioned
+# However, if they contain environment-specific data, they should be ignored
+
+# Common ignores
 *.log
 *.tmp
 *.swp
+.DS_Store
+Thumbs.db
 
-# Environment
+# Dependencies and build artifacts (if any are detected in future)
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
-# VBA specific
-*.vba.bak
-*.vba~
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
