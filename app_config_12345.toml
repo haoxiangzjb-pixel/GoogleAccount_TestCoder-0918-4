@@ -1,0 +1,24 @@
+# Application Configuration
+[app]
+name = "My Application"
+version = "1.0.0"
+debug = true
+
+[server]
+host = "localhost"
+port = 8080
+timeout = 30
+
+[database]
+url = "postgresql://localhost:5432/myapp"
+max_connections = 20
+
+[logging]
+level = "info"
+format = "json"
+output = "stdout"
+
+[features]
+enable_cache = true
+cache_ttl = 3600
+rate_limiting = false
