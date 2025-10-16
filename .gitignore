@@ -1,39 +1,59 @@
 ```
-# Perl-specific
-*.pl~
-*.plx~
-*.pm~
-*.pod~
-
 # Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.bc
 *.o
-*.obj
-*.out
-*.so
-*.dll
 *.a
+*.so
+*.dylib
+*.framework
 
 # Dependencies
-lib/
-blib/
-pm_to_blib/
+Pods/
+Carthage/
+.swift-version
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Build directories
+build/
+.debug/
+.release/
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.xccheckout
+*.playground/
+!Default.playground/
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
