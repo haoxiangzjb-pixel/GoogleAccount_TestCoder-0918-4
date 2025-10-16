@@ -1,11 +1,1 @@
-```
-# Script files
-*.sh
-
-# Temp files
-*.tmp
-*.swp
-
-# Logs
-*.log
-```
+Nothing needs to be added to .gitignore since the only change is adding a single Fortran source file (.f90) which is source code and should not be ignored.
