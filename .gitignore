@@ -1,57 +1,30 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-__pycache__/
-*.pyc
-
-# Logs and temp files
-*.log
+# Lua build artifacts and temp files
+*.luac
+.luac
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
+# Dependencies and build directories
+build/
+dist/
+lib/
+?.so
+?.dll
+?.dylib
 
-# Environment
+# Environment and config
 .env
 .env.local
 *.env.*
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
+# Editors and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
-
-# Archives
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
