@@ -1,4 +1,5 @@
-```
-# Compiled and build artifacts
-*.ml
+(book.xml is a source/config file, so no ignores needed)
+
+```gitignore
+
 ```
