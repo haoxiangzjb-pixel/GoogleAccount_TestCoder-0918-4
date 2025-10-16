@@ -1,0 +1,23 @@
+[app]
+name = "RandomApp"
+version = "2.1.0"
+debug = false
+
+[server]
+host = "0.0.0.0"
+port = 3000
+timeout = 60
+
+[database]
+url = "postgresql://user:pass@localhost:5432/randomapp"
+pool_size = 20
+ssl_enabled = true
+
+[logging]
+level = "debug"
+format = "text"
+output = "file"
+
+[features]
+enable_cache = false
+max_cache_size = 500
