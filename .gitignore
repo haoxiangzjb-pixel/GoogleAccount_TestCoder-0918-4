@@ -1,22 +1,20 @@
 ```
-# Compiled and build artifacts
-*.class
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.o
+*.so
+*.dll
+
+# Plots and generated images
+*.png
 
 # Dependencies
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+library/
+.packages/
 
 # Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+.Rprofile
+Renviron*
 ```
