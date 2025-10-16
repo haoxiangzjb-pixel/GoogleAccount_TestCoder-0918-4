@@ -1,53 +1,31 @@
 ```
-# Compiled files
-*.csproj.user
-*.userosscache
-*.suo
-*.user
-*.aps
-*.ncb
-*.obj
-*.log
-*.pch
+# Compiled and build artifacts
+*.fsx
+*.fsi
+*.dll
+*.exe
 *.pdb
-*.ilk
-*.tmp
 *.cache
-*.iobj
-*.ipdb
-*.tlog
-*.exp
-*.lib
-*.manifest
-*.res
+*.bin
+*.obj
 
 # Dependencies
+.paket/
 packages/
-bin/
-obj/
+lib/
 
-# Environment
-.env
-.env.local
-.env.*
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
-.vs/
 .vscode/
-*.swp
-*.swo
+.idea/
+*.userprefs
+*.user
 
 # OS generated files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
-desktop.ini
-
-# Logs
-*.log
-
-# User-specific files
-*.userprefs
-*.sln.docstates
 ```
