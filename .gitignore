@@ -1,33 +1,24 @@
 ```
-# PHP specific
-*.php~
-*.php.bak
-*.php.swp
+# Jenkins artifacts
+*.jpi
+*.hpi
+*.war
+**/target/
 
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-vendor/
-node_modules/
-*.lock
-
-# Logs and temp files
+# Logs
 *.log
+**/logs/
+
+# Temporary files
 *.tmp
-*.swp
-*.swo
+*.temp
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -35,7 +26,16 @@ node_modules/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Dependencies (if any)
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
