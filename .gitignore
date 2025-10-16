@@ -1,5 +1,73 @@
-(useCounter.jsx is a source file, so no .gitignore rules needed)
+```
+# Compiled Java classes
+*.class
 
-```gitignore
+# Dependencies
+lib/
+libs/
+jars/
 
+# Build directories
+build/
+target/
+out/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temp files
+*.tmp
+*.temp
+*~
+```
+
+Wait, I need to reconsider. The changes only include `.java` and `.class` files, and there are no build artifacts, dependency directories, or other temp files in the change list. The `.class` files are compiled from the `.java` files, so they should be ignored.
+
+Actually, let me re-read the rule: if the change list contains ONLY source or config files (like `.java`) and NO build artifacts, dependencies, or temp files - output empty. But here we have both `.java` (source) AND `.class` (compiled), so this rule doesn't apply.
+
+```
+# Compiled Java classes
+*.class
+
+# Dependencies
+lib/
+libs/
+jars/
+
+# Build directories
+build/
+target/
+out/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temp files
+*.tmp
+*.temp
+*~
 ```
