@@ -1,24 +1,4 @@
 ```
-# PowerShell files
-*.ps1
-*.psm1
-*.psd1
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.cr
 ```
