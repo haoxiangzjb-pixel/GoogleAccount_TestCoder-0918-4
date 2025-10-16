@@ -1,5 +1,1 @@
-(car_info_x9m2.dart is a source code file, so no .gitignore rules needed)
-
-```dart
-
-```
+Nothing should be ignored based on the provided file changes. The added file `simulate_powershell_get_process.sh` is a shell script source file, which should not be ignored.
