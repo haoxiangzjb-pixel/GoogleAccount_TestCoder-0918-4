@@ -1,12 +1,6 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-
-# Dependencies
-target/
-.gradle/
+# Jenkins artifacts
+Jenkinsfile.*
 
 # Logs and temp files
 *.log
@@ -21,4 +15,47 @@ target/
 # Editors
 .vscode/
 .idea/
+
+# Dependencies (if any common ones exist)
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
