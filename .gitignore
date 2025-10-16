@@ -1,31 +1,32 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# TypeScript/JavaScript build artifacts
+*.tsbuildinfo
+*.js.map
+*.ts.map
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+node_modules/
 
-# Logs and temp files
-*.log
-*.tmp
+# Editors
+.vscode/
+.idea/
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
