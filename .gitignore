@@ -1,18 +1,11 @@
 ```
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-bin/
-obj/
+# Compiled Java classes
+*.class
 
 # Dependencies
-packages/
 lib/
-node_modules/
+libs/
+jars/
 
 # Logs and temp files
 *.log
@@ -22,21 +15,9 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.userprefs
-*.user
-*.suo
-*.userosscache
-*.sln.docstates
-
-# OS generated files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-```
 ```
