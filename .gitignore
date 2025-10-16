@@ -1,16 +1,13 @@
 ```
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
 *.out
 
 # Dependencies
-target/
-lib_managed/
-project/
-.mypy_cache/
-.pytest_cache/
+.cpan/
+.coverage
+htmlcov/
 
 # Logs and temp files
 *.log
@@ -24,9 +21,4 @@ project/
 # System files
 .DS_Store
 Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
