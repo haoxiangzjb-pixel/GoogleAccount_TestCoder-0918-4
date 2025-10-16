@@ -1,40 +1,37 @@
-```fsharp
+```
 # Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-*.o
+*.class
+*.jar
+*.war
+*.ear
+*.scala_bak
+*.sc_bak
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+lib_managed/
+project/project/
 target/
-.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Build directories
-dist/
-build/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # System files
 .DS_Store
