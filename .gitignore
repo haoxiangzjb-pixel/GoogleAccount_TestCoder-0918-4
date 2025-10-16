@@ -1,59 +1,38 @@
-```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.bc
-*.o
-*.a
-*.so
-*.dylib
-*.framework
+```typescript
+# Compiled files
+*.js
+*.js.map
+*.d.ts
+
+# Build outputs
+dist/
+build/
+out/
+lib/
 
 # Dependencies
-Pods/
-Carthage/
-.swift-version
-
-# Build directories
-build/
-.debug/
-.release/
-
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.xcuserdatad/
-*.xccheckout
-*.playground/
-!Default.playground/
-*.moved-aside
-DerivedData/
-*.hmap
-*.ipa
-*.dSYM.zip
-*.dSYM
+node_modules/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs
 *.log
 
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
 # Temporary files
 *.tmp
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+*.temp
 ```
