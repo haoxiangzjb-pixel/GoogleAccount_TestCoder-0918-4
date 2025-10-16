@@ -1,40 +1,40 @@
-```julia
-# Compiled and build artifacts
-*.ji
-*.o
-*.so
-*.dll
-*.exe
+```
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Dependencies and packages
-.julia/
-*.jl.c
-*.jl.o
-*.jl.so
+# Configuration files that might be generated
+*.toml
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution
+# Build artifacts
 dist/
 build/
 target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
