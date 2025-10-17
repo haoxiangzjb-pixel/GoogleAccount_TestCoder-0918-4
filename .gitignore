@@ -1,9 +1,5 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-
-# Logs and temp files
+# Jenkins artifacts
 *.log
 *.tmp
 *.swp
@@ -16,4 +12,11 @@
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 ```
