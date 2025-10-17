@@ -1,27 +1,15 @@
 ```
-# Compiled files
-*.hs-boot
-*.hi
+# Compiled and build artifacts
 *.o
-*.dyn_o
-
-# Build artifacts
-dist/
-dist-newstyle/
-cabal-dist/
-
-# IDE/Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
+*.obj
+*.out
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
+# Editors
+.vscode/
+.idea/
 ```
