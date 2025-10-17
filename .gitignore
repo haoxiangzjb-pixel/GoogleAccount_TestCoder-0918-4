@@ -1,13 +1,33 @@
 ```
 # Compiled and build artifacts
-*.pp
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.o
+
+# Dependencies
+.Packages/
+.build/
+.swiftpm/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
