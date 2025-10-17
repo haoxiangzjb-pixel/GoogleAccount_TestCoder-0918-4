@@ -1,1 +1,32 @@
-Nothing should be ignored since the added file `math_utils_13735cd6.ml` is a source code file (.ml is a standard ML source file extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Logs
+*.log
+
+# Perl-specific
+*.pl~
+*.plx~
+*.pm~
+*.t~
+cover_db/
+blib/
+pm_to_blib
+*.bs
+*.o
+*.so
+*.bundle
+
+# Dependencies
+lib/
+local/
+perl5/
+
+# Editors
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+```
