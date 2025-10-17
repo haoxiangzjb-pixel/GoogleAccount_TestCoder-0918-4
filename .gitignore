@@ -1,4 +1,8 @@
 ```
-# Build system
-Makefile_random
+# Temporary files
+*.tmp
+*.temp
+
+# Generated JSON files
+*.json
 ```
