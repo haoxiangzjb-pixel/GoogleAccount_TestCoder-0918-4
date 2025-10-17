@@ -1,4 +1,27 @@
 ```
 # Compiled and build artifacts
-*.ml
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+*.julia/
+.julia_*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.julia/config/
+.julia/logs/
+.julia/scratchspaces/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
