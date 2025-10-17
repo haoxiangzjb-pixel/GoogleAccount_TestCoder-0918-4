@@ -1,21 +1,21 @@
 ```
-# Compiled and build artifacts
-*.php~
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
+# CI/CD
+.github/
 
 # Environment
 .env
 .env.local
 .env.*
 
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
 # Logs
 *.log
 
-# Backup files
-*~
-.#*
+# Temp files
+*.tmp
 ```
