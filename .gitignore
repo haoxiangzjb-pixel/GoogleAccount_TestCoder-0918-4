@@ -1,39 +1,33 @@
 ```
-# Perl-specific
-*.pl~
-*.plx~
-*.pm~
-*.pod~
-
 # Compiled and build artifacts
 *.o
 *.obj
 *.out
-*.so
-*.dll
-*.a
 
 # Dependencies
-lib/
-blib/
-pm_to_blib/
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
 ```
