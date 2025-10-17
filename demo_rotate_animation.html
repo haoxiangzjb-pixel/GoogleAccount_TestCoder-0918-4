@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旋转动画演示</title>
+    <link rel="stylesheet" href="./rotate_animation_89274.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        
+        .container {
+            text-align: center;
+            margin: 20px;
+        }
+        
+        h1 {
+            color: #333;
+        }
+        
+        .controls {
+            margin: 20px 0;
+        }
+        
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+        
+        button:hover {
+            background-color: #2980b9;
+        }
+        
+        .animation-speed {
+            margin: 10px 0;
+        }
+        
+        .animation-speed input {
+            width: 80px;
+            padding: 5px;
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>旋转动画演示</h1>
+        
+        <div class="example-box rotating" id="rotatingBox">
+            旋转中
+        </div>
+        
+        <div class="controls">
+            <button onclick="toggleAnimation()">暂停/继续</button>
+            <button onclick="changeSpeed()">改变速度</button>
+        </div>
+        
+        <div class="animation-speed">
+            <label>动画时长 (秒): </label>
+            <input type="number" id="durationInput" value="2" min="0.1" step="0.1" onchange="updateDuration()">
+        </div>
+        
+        <p>这个动画使用了CSS的@keyframes实现360度旋转效果</p>
+    </div>
+
+    <script>
+        let isAnimating = true;
+        let currentDuration = 2;
+        
+        function toggleAnimation() {
+            const box = document.getElementById('rotatingBox');
+            if (isAnimating) {
+                box.style.animationPlayState = 'paused';
+            } else {
+                box.style.animationPlayState = 'running';
+            }
+            isAnimating = !isAnimating;
+        }
+        
+        function changeSpeed() {
+            const newDuration = currentDuration > 1 ? currentDuration / 2 : currentDuration * 2;
+            currentDuration = newDuration;
+            document.getElementById('rotatingBox').style.animationDuration = newDuration + 's';
+            document.getElementById('durationInput').value = newDuration;
+        }
+        
+        function updateDuration() {
+            const newDuration = parseFloat(document.getElementById('durationInput').value);
+            if (!isNaN(newDuration) && newDuration > 0) {
+                currentDuration = newDuration;
+                document.getElementById('rotatingBox').style.animationDuration = newDuration + 's';
+            }
+        }
+    </script>
+</body>
+</html>
