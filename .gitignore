@@ -1,1 +1,4 @@
-(todo-list-component-2025.js is a source file, so no .gitignore rules needed)
+```
+# Terraform files
+*.tf
+```
