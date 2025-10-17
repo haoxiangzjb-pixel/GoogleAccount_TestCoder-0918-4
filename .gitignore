@@ -1,5 +1,46 @@
-(user_mutation.graphql is a source file, so no ignores needed)
+```
+# Compiled files
+*.hi
+*.o
+*.so
+*.dyn_o
+*.dyn_hi
 
-```graphql
+# Build artifacts
+dist/
+build/
+.sdist-tmp/
+.cabal-sandbox/
+cabal-dev/
 
+# Dependencies
+.stack-work/
+.cabal/
+cabal-helper-*/
+.hie/
+
+# Logs and temp files
+*.log
+*.tmp
+*~
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System
+.DS_Store
+Thumbs.db
 ```
