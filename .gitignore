@@ -1,43 +1,19 @@
 ```
-# Dart tooling
-.dart_tool/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Dependencies
-.dart_tool/package_config.json
-.dart_tool/package_graph.json
-
-# Lock files
-pubspec.lock
-
-# Compiled/Generated files
-*.dart.js
-*.dart.js.map
-*.part.js
-*.part.js.map
-*.sum
-*.untranslatable.dart
-
-# Build outputs
-build/
-dist/
-out/
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
 ```
