@@ -1,28 +1,38 @@
 ```
-# Compiled and build artifacts
-*.class
+# Zig build artifacts and dependencies
+zig-*/
+**/zig-cache/
+**/zig-out/
+
+# Compiled binaries and build artifacts
 *.o
 *.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
 *.out
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
+**/node_modules/
+**/venv/
+**/env/
+**/.venv/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
@@ -31,17 +41,6 @@ __pycache__/
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
-.gradle/
 
 # Compressed files
 *.zip
@@ -66,4 +65,69 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Python specific (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Rust specific (if applicable)
+target/
+Cargo.lock
+
+# Go specific (if applicable)
+go.mod
+go.sum
+*.mod
+*.sum
+
+# Java specific (if applicable)
+*.class
+*.jar
+*.war
+*.ear
+*.gradle/
+.gradle/
+
+# Node.js specific
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# C/C++ specific
+*.i
+*.ii
+*.s
+*.S
+*.ko
+
+# Build systems
+Makefile
+CMakeFiles/
+CMakeCache.txt
+cmake_install.manifest
+
+# Documentation and generated files
+docs/_build/
+*.rst~
+
+# OS generated files
+*.swp
+*~
+.DS_Store
+ehthumbs.db
+Icon?
+Thumbs.db
 ```
