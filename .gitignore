@@ -1,4 +1,4 @@
 ```
-# GraphQL schema files
-*.graphql
+# Docker compose files
+docker-compose-*.yml
 ```
