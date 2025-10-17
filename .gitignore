@@ -1,4 +1,55 @@
 ```
-# GraphQL schema files
-*.graphql
+# Compiled Java files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Build directories
+build/
+dist/
+target/
+
+# Dependencies
+lib/
+libs/
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python (if mixed project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
 ```
