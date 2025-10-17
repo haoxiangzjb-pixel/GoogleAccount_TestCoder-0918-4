@@ -1,1 +1,41 @@
-(empty)
+```
+# Dart/Flutter
+.dart_tool/
+.dart_server/
+.buildlog
+.packages
+*.dart.js
+*.dart.js.map
+*.expanded_gen
+*.g.dart
+*.freezed.dart
+*.g.part
+
+# Dependencies
+pubspec.lock
+
+# Logs
+*.log
+**/logs
+
+# Environment
+.env
+.env.local
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
