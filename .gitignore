@@ -1,4 +1,32 @@
 ```
-# PowerShell session files
-*.ps1
+# Ruby specific ignores
+*.gem
+*.rbc
+coverage/
+*.lock
+.bundle/
+
+# Dependencies
+vendor/bundle/
+vendor/cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
