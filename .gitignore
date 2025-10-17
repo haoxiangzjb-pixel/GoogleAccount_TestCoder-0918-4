@@ -1,3 +1,33 @@
-(focus-input-directive.vue is a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled and build artifacts
+*.swiftc
+*.o
+*.obj
+build/
+DerivedData/
 
-(empty - output nothing)
+# Dependencies
+Pods/
+Carthage/
+.xcworkspace/
+xcuserdata/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# iOS/Mac specific
+*.ipa
+*.app
+*.dSYM/
+```
