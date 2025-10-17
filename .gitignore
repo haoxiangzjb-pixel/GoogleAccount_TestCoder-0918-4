@@ -1,16 +1,19 @@
 ```
-# Compiled files
+# Compiled and build artifacts
+*.mex*
 *.o
 *.obj
-*.hi
-*.chi
-*.chs
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
 
 # Dependencies
-cabal-dist/
-dist/
-dist-newstyle/
-.stack-work/
+matlab/
+*.mat
+*.fig
 
 # Logs and temp files
 *.log
