@@ -1,5 +1,4 @@
-(user_mutation.graphql is a source file, so no ignores needed)
-
-```graphql
-
+```
+# Configuration files
+*.hcl
 ```
