@@ -1,3 +1,36 @@
-(join_users_orders_query_7f3a1b8c2d4e5f6.sql is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-(empty — output nothing)
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+```
