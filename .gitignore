@@ -1,71 +1,8 @@
 ```
-# Groovy build artifacts
-*.class
-build/
-target/
+# HTML files (likely generated/temporary)
+*.html
 
-# Dependencies
-.gradle/
-lib/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if Python project)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-.eggs/
-dist/
-*.dist-info/
-*.egg
-.venv/
-venv/
-.env
-.env.local
-*.env.*
-
-# Node.js (if Node.js project)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-dist/
-build/
-*.min.js
-*.min.css
-
-# Java (if Java project)
-*.class
-*.jar
-*.war
-*.ear
-target/
-.gradle/
-build/
-!filter_closure_1760555792_37.groovy
+*.temp
 ```
