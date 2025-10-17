@@ -1,7 +1,1 @@
-```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-```
+Nothing should be ignored based on the provided file changes. The added file 'apache_install.pp' appears to be a Puppet manifest file, which is source code and should not be ignored.
