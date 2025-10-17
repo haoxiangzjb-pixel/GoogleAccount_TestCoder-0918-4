@@ -1,51 +1,48 @@
 ```
-# Database files
-*.sql
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Editor/IDE files
-.vscode/
-.idea/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
-# Build artifacts
-dist/
-build/
-target/
-*.exe
-*.dll
-*.so
-*.a
+# Compiled and build artifacts
 *.o
 *.obj
 *.out
 
-# System files
+# Dependencies
+julia-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Julia specific
+*.ji
+*.jl.cov
+*.jl.dll
+*.jl.so
+*.jl.dylib
+*.jl.a
+*.jl.o
+*.jl.obj
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Backup and swap files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
