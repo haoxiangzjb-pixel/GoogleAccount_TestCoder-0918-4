@@ -1,4 +1,10 @@
 ```
-# CI/CD
-.github/workflows/
+# Swap files
+swap_data_*.txt
+swap_template
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
 ```
