@@ -1,31 +1,44 @@
-```python
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+*.jar
+*.war
+*.ear
+*.so
+*.dll
+*.exe
+
+# Dependencies
+target/
+lib/
+project/target/
+.mypy_cache/
+.pytest_cache/
 .coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
+coverage/
+htmlcov/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# Images
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.bmp
-*.webm
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*
 ```
