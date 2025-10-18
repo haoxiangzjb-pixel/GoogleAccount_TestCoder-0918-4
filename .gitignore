@@ -1,3 +1,1 @@
-Nothing should be ignored in this case, as the added file 'factorial_recursive_abc123.ml' is a source code file (.ml is a common extension for OCaml or other functional programming languages) and no build artifacts, dependencies, or temporary files are present in the changes.
-
-(empty output)
+(empty)
