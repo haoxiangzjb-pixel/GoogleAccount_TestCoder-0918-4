@@ -1,1 +1,29 @@
-Nothing needs to be added to .gitignore since the only change is adding a single Fortran source file (.f90) which is source code and should not be ignored.
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+```
