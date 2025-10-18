@@ -1,5 +1,4 @@
-(plot_bar_chart.R is a source file, so no .gitignore rules needed)
-
-```gitignore
-
+```
+# Backup scripts
+backup_*.sh
 ```
