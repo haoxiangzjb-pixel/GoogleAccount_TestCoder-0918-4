@@ -1,3 +1,12 @@
-(join_users_orders_query_7f3a1b8c2d4e5f6.sql is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+#Temp files
+*.tmp
+*.swp
+*.swo
 
-(empty — output nothing)
+#PowerShell temp files
+tmp.*
+
+#Logs
+*.log
+```
