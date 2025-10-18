@@ -1,4 +1,1 @@
-```
-# PowerShell session files
-*.ps1
-```
+Nothing should be ignored in this case. The added files are Python source code files (.py), which are source files that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
