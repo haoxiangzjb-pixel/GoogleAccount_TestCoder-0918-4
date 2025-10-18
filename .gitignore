@@ -1,47 +1,11 @@
 ```
-# Dependencies
-node_modules/
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
 
-# Build artifacts
-dist/
-build/
-coverage/
-.nyc_output/
+# Compressed archives
+*.tar.xz
+*.tar.gz
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Logs
-*.log
-
-# OS generated
-.DS_Store
-Thumbs.db
-
-# Test files
-coverage/
-.nyc_output/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Package lock
-package-lock.json
-
-# Temporary files
-*.tmp
-*.temp
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Zigup tool
+zigup.tar.gz
 ```
