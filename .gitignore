@@ -1,19 +1,49 @@
 ```
-# Shell script backups/temps
-*.sh.swp
-*.sh~
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+target/
+.libs/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Scala specific
+*.jar
+*.class
+lib_managed/
+src_managed/
+target/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
