@@ -1,11 +1,12 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Configuration files that might be generated
-*.ini
+# Dependencies
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -16,27 +17,8 @@
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Dependencies
-.venv/
-venv/
-env/
-ENV/
-.venv.bak/
-venv.bak/
-
-# Build directories
-build/
-dist/
+# Environment
+.env
+.env.local
+*.env.*
 ```
