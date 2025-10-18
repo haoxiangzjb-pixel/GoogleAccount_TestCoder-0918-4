@@ -1,5 +1,30 @@
-(filter_closure_abc123.groovy seems to be a source code file, not a build artifact, dependency, or temp file, so no .gitignore rules are needed)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-```gitignore
+# Dependencies
+lib/
+target/
+build/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
 ```
