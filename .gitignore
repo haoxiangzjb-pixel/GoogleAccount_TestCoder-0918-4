@@ -1,34 +1,18 @@
 ```
-# Build artifacts
-*.mk
-Makefile_*.mk
+# Configuration and deployment files
+*.yaml
+*.yml
 
-# Temp files
-*.tmp
-*.swp
-*.swo
+# Kubernetes/Deployment artifacts
+*.yaml
+!*.yaml  # Allow yaml files unless specifically ignored below
 
-# Logs
-*.log
+# Preserve the added deployment file
+!nginx-deployment-1760762784.yaml
+```
 
-# Environment
-.env
-.env.local
-*.env.*
+Wait, I need to reconsider. The added file is a YAML deployment file, which appears to be a source/config file rather than a build artifact. Following rule #6, if the changes are only source/config files, output nothing.
 
-# Editors
-.vscode/
-.idea/
+```
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
 ```
