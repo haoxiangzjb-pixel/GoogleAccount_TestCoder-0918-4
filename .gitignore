@@ -1,1 +1,21 @@
-Nothing should be ignored in this case, as only a Python source file (.py) was added without any build artifacts, dependencies, or temporary files.
+```
+# R plots and generated images
+Rplots.pdf
+*.png
+
+# Temporary and generated files
+*.tmp
+*.swp
+
+# Environment and cache
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+```
