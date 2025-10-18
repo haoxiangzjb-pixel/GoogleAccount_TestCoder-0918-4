@@ -1,0 +1,76 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+
+# Source directory
+SRCDIR = src
+
+# Build directory
+BUILDDIR = build
+
+# Test directory
+TESTDIR = test
+
+# Main executable name
+TARGET = main
+
+# Find all source files
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+TEST_SOURCES = $(wildcard $(TESTDIR)/*.cpp)
+TEST_OBJECTS = $(TEST_SOURCES:$(TESTDIR)/%.cpp=$(BUILDDIR)/%_test.o)
+TEST_TARGET = test_runner
+
+# Default target
+.PHONY: all
+all: build
+
+# Build target
+.PHONY: build
+build: $(TARGET)
+	@echo "Build completed successfully!"
+
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $@
+
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+.PHONY: test
+test: build_tests run_tests
+
+.PHONY: build_tests
+build_tests: $(TEST_TARGET)
+
+$(TEST_TARGET): $(OBJECTS) $(TEST_OBJECTS)
+	$(CXX) $(CXXFLAGS) $(OBJECTS) $(TEST_OBJECTS) -o $@
+
+$(BUILDDIR)/%_test.o: $(TESTDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+.PHONY: run_tests
+run_tests: $(TEST_TARGET)
+	@echo "Running tests..."
+	./$(TEST_TARGET)
+
+# Clean target
+.PHONY: clean
+clean:
+	rm -rf $(BUILDDIR)
+	rm -f $(TARGET) $(TEST_TARGET)
+	@echo "Clean completed!"
+
+# Debug target to show variables
+.PHONY: debug
+debug:
+	@echo "SOURCES: $(SOURCES)"
+	@echo "OBJECTS: $(OBJECTS)"
+	@echo "TEST_SOURCES: $(TEST_SOURCES)"
+	@echo "TEST_OBJECTS: $(TEST_OBJECTS)"
