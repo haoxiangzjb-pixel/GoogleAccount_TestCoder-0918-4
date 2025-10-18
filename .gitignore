@@ -1,56 +1,36 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Kubernetes/Docker related
+*.yaml
+*.yml
 
-# Dependencies
+# If this is a Kubernetes project with potential build artifacts
+build/
+dist/
+target/
+
+# Dependencies (if any)
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
-
-# Build directories
-dist/
-build/
-target/
+__pycache__/
 *.egg-info/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
+# OS specific
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-.pytest_cache/
-.mypy_cache/
 
 # Compressed files
 *.zip
