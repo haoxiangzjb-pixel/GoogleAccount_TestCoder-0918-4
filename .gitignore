@@ -1,4 +1,5 @@
-```
-# CI/CD
-.github/workflows/
+(filter_closure_abc123.groovy seems to be a source code file, not a build artifact, dependency, or temp file, so no .gitignore rules are needed)
+
+```gitignore
+
 ```
