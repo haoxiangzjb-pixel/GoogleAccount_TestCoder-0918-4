@@ -1,3 +1,4 @@
 ```
-*.ex
+# Compiled and build artifacts
+*.cr
 ```
