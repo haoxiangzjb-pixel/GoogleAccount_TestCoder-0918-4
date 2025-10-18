@@ -1,39 +1,21 @@
 ```
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.so
-*.dll
-*.dylib
-
-# Dependencies and build artifacts
-.julia/
-build/
-dist/
+# Compiled and build artifacts
 *.o
 *.obj
+*.out
 
-# Editors and IDEs
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Environment and temp files
+# Environment
 .env
-.env.local
-*.tmp
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
-.mypy_cache/
-.pytest_cache/
+.env.
 ```
