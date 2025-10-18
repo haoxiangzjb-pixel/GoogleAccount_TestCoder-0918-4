@@ -1,7 +1,1 @@
-```
-# JSON files that appear to be build artifacts or temporary files
-*.json
-
-# Backup the original rule
-*.log
-```
+(redis_script_12345.py is a source code file, and there are no build artifacts, dependencies, or temp files in the changes)
