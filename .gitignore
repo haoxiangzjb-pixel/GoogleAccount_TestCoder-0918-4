@@ -1,17 +1,13 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
 *.o
 *.obj
-*.out
+*.hi
 
 # Dependencies
-.nimble/
-nimcache/
+.stack-work/
+dist/
+cabal/
 
 # Logs and temp files
 *.log
@@ -25,5 +21,40 @@ nimcache/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
+build/
+target/
+.gradle/
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
