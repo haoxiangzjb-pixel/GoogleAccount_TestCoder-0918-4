@@ -1,12 +1,38 @@
 ```
-# Executables
-ownership_demo
+# Compiled and build artifacts
+*.solc
+*.bin
+*.abi
+*.json # if solidity build artifacts
 
-# Temporary/Rust build artifacts
-*.rs.bk
-*.rs~
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
 
-# Rust-specific
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
 target/
-Cargo.lock
 ```
