@@ -1,25 +1,28 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+# F# specific
+*.fsx~
+*.fsi
+*.fsproj.user
+*.fsproj.binlog
+bin/
+obj/
+out/
 
 # Dependencies
-ebin/
-deps/
-_build/
+.paket/
+packages/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
+.idea/
 ```
