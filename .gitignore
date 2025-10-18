@@ -1,36 +1,44 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.dll
-*.so
-*.a
-*.lib
-*.dylib
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
 *.exe
+*.out
+*.o
+*.a
+*.so
+*.dll
+*.dylib
 
-# Dependencies
-octave-workspace/
-__pycache__/
-*.octave-workspace
+# OCaml dependency directories
+_dbuild/
+.opam/
+esy.lock/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# General build directories
+build/
+dist/
+target/
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# System files
+.DS_Store
+Thumbs.db
 ```
