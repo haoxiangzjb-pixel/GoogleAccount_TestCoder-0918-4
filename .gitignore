@@ -1,27 +1,14 @@
-```
-# Compiled files
-*.class
+```bash
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
+*.swp
+*.swo
 
-# Dependencies
-lib/
-libs/
-jars/
-
-# IDE
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# System
-.DS_Store
-Thumbs.db
+# Temporary files
+*.tmp
+*.temp
 
 # Logs
 *.log
-
-# Temp files
-*.tmp
-*.temp
 ```
