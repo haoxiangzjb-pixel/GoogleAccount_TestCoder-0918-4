@@ -1,20 +1,35 @@
 ```
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
+# Compiled and build artifacts
 *.o
-*.so
-*.dll
-
-# Plots and generated images
-*.png
+*.obj
+*.out
+*.adb
 
 # Dependencies
-library/
-.packages/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
-.Rprofile
-Renviron*
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
