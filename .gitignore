@@ -1,4 +1,4 @@
 ```
-# API response files
-api_response_*.json
+# CI/CD
+.github/workflows/
 ```
