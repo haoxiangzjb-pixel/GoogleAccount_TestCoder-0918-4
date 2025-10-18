@@ -1,26 +1,25 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
+# Compiled and build artifacts
+*.mex*
 *.o
 *.obj
-*.a
-*.so
 *.dll
+*.so
+*.a
+*.lib
+*.dylib
 *.exe
 
 # Dependencies
-zig-*/
+octave-workspace/
+__pycache__/
+*.octave-workspace
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
@@ -29,4 +28,9 @@ zig-*/
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
