@@ -1,22 +1,17 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.tsbuildinfo
 
 # Dependencies
-target/
-.libs/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+node_modules/
 
 # Editors
 .vscode/
 .idea/
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -26,24 +21,11 @@ target/
 # Coverage
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Scala specific
-*.jar
-*.class
-lib_managed/
-src_managed/
+# Build outputs
+dist/
+build/
 target/
-
-# System files
-.DS_Store
-Thumbs.db
+out/
 ```
