@@ -24,9 +24,9 @@ my %word_count;
 
 # Read the file line by line
 while (my $line = <$fh>) {
-    # Convert to lowercase and split into words
-    # This regex matches sequences of alphanumeric characters and apostrophes
-    my @words = $line =~ /\b[\w']+\b/g;
+    # Convert to lowercase and extract words (alphanumeric characters)
+    $line = lc($line);
+    my @words = $line =~ /\b\w+\b/g;
     
     # Count each word
     foreach my $word (@words) {
@@ -37,9 +37,12 @@ while (my $line = <$fh>) {
 # Close the file
 close($fh);
 
-# Print the word frequencies in descending order of count
+# Sort words by frequency (in descending order)
+my @sorted_words = sort { $word_count{$b} <=> $word_count{$a} } keys %word_count;
+
+# Print the word frequencies
 print "Word frequencies in '$filename':\n";
-print "-" x 40 . "\n";
-for my $word (sort { $word_count{$b} <=> $word_count{$a} } keys %word_count) {
-    printf "%-20s : %d\n", $word, $word_count{$word};
+print "-------------------------------\n";
+foreach my $word (@sorted_words) {
+    printf "%-15s : %d\n", $word, $word_count{$word};
 }
