@@ -1,36 +1,45 @@
 ```
-# YAML/Ansible files
-*.retry
+# Compiled MATLAB files
+*.mex*
+*.mat
+*.fig
+*.p
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Python build artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
 
-# Environment
+# Dependencies
+venv/
+.venv/
 .env
 .env.local
-.env.
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
+# Distribution artifacts
+dist/
+build/
 *.egg-info/
-
-# System
-.DS_Store
-Thumbs.db
 ```
