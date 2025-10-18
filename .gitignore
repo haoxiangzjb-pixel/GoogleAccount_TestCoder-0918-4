@@ -1,13 +1,6 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdo
-*.swo
-
-# Dependencies
-.Packages/
-.build/
-.swift-version
+# Compiled files
+*.m
 
 # Logs and temp files
 *.log
@@ -22,15 +15,24 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-DerivedData/
-*.plist
-*.xcuserstate
-project.xcworkspace/
-xcuserdata/
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# System files
+.DS_Store
+Thumbs.db
 ```
