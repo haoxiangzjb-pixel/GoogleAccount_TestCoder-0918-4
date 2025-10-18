@@ -1,1 +1,4 @@
-Nothing to output - the added file 'mysql_connect_2be9dae3a20b27d3.php' is a PHP source code file and should not be added to .gitignore.
+```toml
+# Configuration
+app_config.toml
+```
