@@ -1,13 +1,26 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.out
+
+# Dependencies
+build/
+dist/
+
+# Logs and temp files
+*.log
 *.tmp
-*.temp
 *.swp
-*.swo
 
-# HTML temp files
-*.html
+# Editors
+.vscode/
+.idea/
 
-# Random temp files
-random_page_tmp.*.html
+# Environment
+.env
+.env.local
+.env.*
 ```
