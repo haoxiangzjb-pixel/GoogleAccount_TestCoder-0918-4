@@ -1,21 +1,32 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.out
+*.pyc
+*.class
+*.o
 
 # Dependencies
-.nimble/
-nimcache/
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -25,8 +36,6 @@ nimcache/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
