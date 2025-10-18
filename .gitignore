@@ -1,5 +1,19 @@
 ```
-# Configuration files
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+
+# Dependencies
+*.gpr
+*.adu
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
