@@ -1,12 +1,17 @@
-```
-# Compiled files
-*.class
+```rust
+# Compiled and build artifacts
+target/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+Cargo.lock
+vendor/
 
 # Logs and temp files
 *.log
@@ -16,7 +21,7 @@ __pycache__/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -24,8 +29,7 @@ __pycache__/
 *.swp
 *.swo
 
-# Build directories
-build/
-dist/
-target/
+# Rust-specific
+**/target/
+Cargo.lock
 ```
