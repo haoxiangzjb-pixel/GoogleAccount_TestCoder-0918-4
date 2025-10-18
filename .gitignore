@@ -1,67 +1,49 @@
 ```
+# Terraform/HCL related
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terragrunt-cache/
+
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
 *.out
+dist/
+build/
+target/
 
 # Dependencies
-julia-*/
-zig*/
-target/
-.gradle/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.pytest_cache/
-.mypy_cache/
-
-# Node
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Build outputs
-dist/
-build/
-*.min.js
-*.min.css
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Archives
+# Compressed files
 *.zip
 *.gz
 *.tar
