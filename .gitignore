@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added file `pymongo_insert_2i6pxznv.py` is a Python source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.out
+
+# Dependencies
+octave-workspace/
+__pycache__/
+*.egg-info/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
