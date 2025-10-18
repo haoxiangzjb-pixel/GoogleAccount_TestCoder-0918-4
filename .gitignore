@@ -1,1 +1,7 @@
-(empty)
+```
+# JSON files that appear to be build artifacts or temporary files
+*.json
+
+# Backup the original rule
+*.log
+```
