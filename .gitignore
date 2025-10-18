@@ -1,9 +1,26 @@
 ```
-# Configuration and temporary files
-*.toml
-*.tmp
-*.temp
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
 
-# Random files
-random_name.txt
+# Dependencies
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.stack-work/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
