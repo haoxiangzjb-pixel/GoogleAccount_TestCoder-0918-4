@@ -1,0 +1,16 @@
+---
+- name: Service restart playbook
+  hosts: all
+  become: true
+  vars:
+    target_service: "nginx"
+  tasks:
+    - name: Ensure service is restarted
+      service:
+        name: "{{ target_service }}"
+        state: restarted
+      register: service_result
+
+    - name: Display service status
+      debug:
+        msg: "Service {{ target_service }} restart result: {{ service_result }}"

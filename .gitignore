@@ -1,35 +1,36 @@
 ```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.exe
-*.out
-*.o
-*.obj
-
-# OCaml build directories
-_dune/
-_build/
-*.install
-
-# Dependencies
-.opam/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# YAML/Ansible files
+*.retry
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+
+# System
+.DS_Store
+Thumbs.db
 ```
