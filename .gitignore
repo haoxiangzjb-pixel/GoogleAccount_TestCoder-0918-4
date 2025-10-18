@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added file `simulate_powershell_get_process.sh` is a shell script source file, which should not be ignored.
+```
+# Prolog related
+*.pl~
+*.plt
+*.qlf
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
