@@ -1,8 +1,15 @@
 ```
+# GraphQL files
+*.graphql
+
 # Compiled and build artifacts
-*.class
+*.pyc
+__pycache__/
 *.o
 *.obj
+dist/
+build/
+*.class
 *.exe
 *.dll
 *.so
@@ -10,52 +17,37 @@
 *.out
 
 # Dependencies
+.venv/
+venv/
+node_modules/
+.mypy_cache/
+.pytest_cache/
 target/
-.libs/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-.Pytest_cache/
-
-# JVM
-*.class
-*.jar
-*.war
-*.ear
-.Ds_Store
-Thumbs.db
-
-# Scala specific
-*.tasty
-*.jar
-*.class
-lib_managed/
-src_managed/
-target/
 
 # Compressed files
 *.zip
