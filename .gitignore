@@ -1,22 +1,21 @@
 ```
-# Build artifacts
-*.o
-*.obj
-*.out
+# Terraform files
+*.tf
+*.tfstate
+*.tfvars
+.terraform/
 
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# Logs
-*.log
-
-# Editors
-.vscode/
-.idea/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
