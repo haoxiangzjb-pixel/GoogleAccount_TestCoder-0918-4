@@ -1,15 +1,3 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-find_max
+(postgres_connection_5832.py is a source file, so no .gitignore rules needed)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Generated result files
-*.txt
-```
+(empty output)
