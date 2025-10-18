@@ -1,5 +1,11 @@
-(car.dart is a source file, so no .gitignore content needed)
+```
+# Output files
+*.txt
+*.log
 
-```dart
+# Debian packages
+*.deb
 
+# Dependencies
+packages-microsoft-prod.deb
 ```
