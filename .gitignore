@@ -1,4 +1,5 @@
 ```
-# API response files
-api_response_*.json
+# PowerShell script backup/swap files
+*.ps1~
+*~
 ```
