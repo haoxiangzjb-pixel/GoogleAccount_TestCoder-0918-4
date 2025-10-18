@@ -1,4 +1,1 @@
-```
-# Generated from file changes
-*.thrift
-```
+Nothing should be ignored based on the provided file changes. The added file 'pJj0ukFeZs.groovy' is a source code file that doesn't match any common ignore patterns, and there are no build artifacts, dependencies, or temporary files in the changes.
