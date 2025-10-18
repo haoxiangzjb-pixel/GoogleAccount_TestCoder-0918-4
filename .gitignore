@@ -1,4 +1,41 @@
 ```
-# GraphQL schema files
-*.graphql
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+target/
+lib_managed/
+project_target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Scala specific
+*.jar
+*.war
+*.ear
+.DS_Store
 ```
