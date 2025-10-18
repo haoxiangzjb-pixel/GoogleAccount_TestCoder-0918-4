@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'disk_usage_check.sh' is a shell script source file, which should not be ignored.
+Nothing should be ignored in this case, as the added files (fgq8y7ijuo.html, form.html) are HTML source files, which are legitimate project files that should be tracked in version control.
