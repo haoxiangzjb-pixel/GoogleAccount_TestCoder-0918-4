@@ -1,83 +1,48 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
 # Dependencies
-target/
-.libs/
+node_modules/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Package manager
+package-lock.json
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Coverage
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Coverage reports
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Python
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
-*.so
-.Pytest_cache/
 
-# JVM
-*.class
-*.jar
-*.war
-*.ear
-.Ds_Store
-Thumbs.db
-
-# Scala specific
-*.tasty
-*.jar
-*.class
-lib_managed/
-src_managed/
+# Build outputs
+dist/
+build/
 target/
+*.out
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Virtual environments
+venv/
+.venv/
 ```
