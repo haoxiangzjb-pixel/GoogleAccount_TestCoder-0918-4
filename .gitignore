@@ -1,58 +1,43 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.fst
-*.log
-*.txt
-*.out
-*.bin
-*.obj
-*.o
-*.a
-*.so
-*.dll
-*.exe
-
-# Dependencies and build directories
-build/
-dist/
-lib/
-obj/
-target/
-
-# Simulation and synthesis tools
-*.vvp
-*.blif
-*.edif
-*.ngc
-*.bit
-*.bin
-*.mif
-*.hex
-
-# Logs and temporary files
-*.log
+# Temporary and generated files
 *.tmp
-*.swp
-*.swo
+*.temp
 
-# Editors
+# JSON files that might be generated
+*.json
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Dependencies and build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+dist/
+build/
+target/
+.venv/
+venv/
+.env/
 ```
