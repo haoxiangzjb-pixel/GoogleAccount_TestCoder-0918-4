@@ -1,14 +1,13 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
 *.o
 *.obj
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+target/
+.libs/
 
 # Logs and temp files
 *.log
@@ -18,25 +17,36 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Backup and temp files
+*~
+*.bak
+*.backup
+*.swp
+*.swo
 
-# MyPy
-.mypy_cache/
+# OS generated files
+.DS_Store
+Thumbs.db
 
-# Pytest
-.pytest_cache/
-
-# Distribution
-dist/
-build/
-*.egg-info/
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
 ```
