@@ -1,8 +1,38 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# schema.graphql
-# a55e81bb6193cbc1.graphql
+# Compiled and build artifacts
+*.plc
+*.o
+*.obj
+*.out
 
-# No build artifacts, dependencies, or temp files detected in changes
-# Only GraphQL schema files were added, which are source files
+# Dependencies
+cpan/
+lib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Backup and swap files
+*~
+*.bak
+*.swp
+*.swo
+
+# Perl-specific
+*.al
+*.bs
+blib/
+*x
+pm_to_blib
 ```
