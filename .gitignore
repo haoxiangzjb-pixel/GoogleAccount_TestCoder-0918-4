@@ -1,38 +1,36 @@
 ```
-# Compiled and build artifacts
-*.solc
-*.bin
-*.abi
-*.json # if solidity build artifacts
+# Elixir/Erlang specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+cover/
+erl_crash.dump
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+deps/
+mix.lock
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution artifacts
-dist/
-build/
-target/
+cover/
+.coverage/
 ```
