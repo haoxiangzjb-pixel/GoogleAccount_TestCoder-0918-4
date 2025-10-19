@@ -1,1 +1,41 @@
-(recipe_random_name.rb is a source code file, so no files in the changeset require ignoring)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Generated Lua files
+*.lua
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Build directories
+dist/
+build/
+target/
+```
