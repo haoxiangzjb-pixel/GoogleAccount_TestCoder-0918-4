@@ -1,40 +1,25 @@
 ```
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.egg-info/
-.Python
-
-# Build artifacts
+# Dart/Flutter build artifacts
+.dart_tool/
+.build/
 dist/
-build/
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.o
-*.obj
-*.exe
-*.dll
-*.a
-*.lib
-*.out
+*.dart.js
+*.js
+*.map
+
+# Dependencies
+pubspec.lock
+.packages
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -42,37 +27,7 @@ Thumbs.db
 *.swp
 *.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-.mypy_cache/
-.pytest_cache/
-.hypothesis/
-
-# Docker
-.dockerenv
-.Dockerfile
-!Dockerfile*
+# OS
+.DS_Store
+Thumbs.db
 ```
