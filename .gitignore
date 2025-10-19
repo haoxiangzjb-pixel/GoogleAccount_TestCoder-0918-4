@@ -1,7 +1,5 @@
-```
-# Executable files
-max_finder
+(book.xml is a source/config file, so no ignores needed)
 
-# Output files
-*.txt
+```gitignore
+
 ```
