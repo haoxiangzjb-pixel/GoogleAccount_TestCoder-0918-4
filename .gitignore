@@ -1,11 +1,23 @@
 ```
-# JSON data files (if they are temporary/generated)
-*.json
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
 
-# Temp files
-*.tmp
-*.temp
+# Dependencies
+ebin/
+deps/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
