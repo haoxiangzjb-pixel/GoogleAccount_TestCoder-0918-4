@@ -1,4 +1,4 @@
 ```
-# GraphQL schema files
-*.graphql
+# Generated from file changes
+*.proto
 ```
