@@ -1,7 +1,31 @@
 ```
-# Temporary shell scripts
-*.sh
+# Temporary files
+*.tmp
+tmp.*
 
-# Backup files
-*backup*
+# Compiled and build artifacts
+*.fsxproj
+*.fsproj
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.paket/
+packages/
+node_modules/
+
+# Logs and temp files
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
