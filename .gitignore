@@ -1,28 +1,29 @@
 ```
-# F# specific
-*.fsx~
-*.fsi
-*.fsproj.user
-*.fsproj.binlog
-bin/
-obj/
-out/
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.p6c
+*.nqp
 
 # Dependencies
-.paket/
-packages/
+local/lib/perl5/
+*.lock
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
