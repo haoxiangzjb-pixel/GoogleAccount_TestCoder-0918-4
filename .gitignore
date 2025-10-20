@@ -1,1 +1,4 @@
-(numbers_processing_8742.fs is a source code file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.fs
+```
