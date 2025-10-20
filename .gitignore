@@ -1,43 +1,4 @@
 ```
-# Temporary and generated files
-*.tmp
-*.temp
-
-# JSON files that might be generated
-*.json
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-dist/
-build/
-target/
-.venv/
-venv/
-.env/
+# Compiled and build artifacts
+*.r
 ```
