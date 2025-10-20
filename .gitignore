@@ -1,39 +1,5 @@
-```
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.so
-*.dll
-*.dylib
+(button-shadow-style-7394.css is a CSS source file, so no ignores needed)
 
-# Dependencies and build artifacts
-.julia/
-build/
-dist/
-*.o
-*.obj
+```css
 
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment and temp files
-.env
-.env.local
-*.tmp
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
-.mypy_cache/
-.pytest_cache/
 ```
