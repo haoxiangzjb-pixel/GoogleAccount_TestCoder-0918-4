@@ -1,39 +1,56 @@
 ```
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.so
-*.dll
-*.dylib
+# VBA/Excel related files
+*.vba
+*.bas
+*.frm
+*.cls
+*.vbp
+*.ds
+*.cache
 
-# Dependencies and build artifacts
-.julia/
-build/
-dist/
-*.o
-*.obj
+# Backup files
+*.bak
+*.~*
+*~
+*.tmp
 
-# Editors and IDEs
+# Excel specific
+*.xlsb
+*.xlsm
+*.xltm
+*.xlam
+*.xla
+*.xlb
+*.xlc
+*.xld
+*.xll
+*.xlm
+*.xlt
+*.xlw
+*.dif
+*.slk
+*.prn
+*.txt
+*.csv
+
+# Temporary files
+Thumbs.db
+*.tmp
+*~
+~$*
+.DS_Store
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Environment and temp files
-.env
-.env.local
-*.tmp
+# Logs
 *.log
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
-.mypy_cache/
-.pytest_cache/
+# Environment
+.env
+.env.local
+*.env.*
 ```
