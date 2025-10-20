@@ -1,27 +1,34 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.class
+*.jar
+*.war
+*.ear
+*.scala
+*.sbt
+target/
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+lib_managed/
+project/project/
+.project
+.classpath
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.backup
 
 # System files
 .DS_Store
