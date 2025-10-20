@@ -1,0 +1,15 @@
+---
+# Ansible task to copy a file with a random name
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy file and rename with random suffix
+      copy:
+        src: /workspace/Makefile
+        dest: "/tmp/copy_{{ 10000 | random }}_{{ ansible_date_time.epoch }}.txt"
+        mode: '0644'
+      register: copy_result
+
+    - name: Display copied file name
+      debug:
+        msg: "File copied to {{ copy_result.dest }}"

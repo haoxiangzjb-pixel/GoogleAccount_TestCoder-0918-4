@@ -1,15 +1,17 @@
 ```
+# Ansible related
+*.retry
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.class
 *.o
 *.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
 *.out
+dist/
+build/
+target/
 
 # Dependencies
 node_modules/
@@ -23,7 +25,6 @@ venv/
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
@@ -38,12 +39,6 @@ coverage/
 htmlcov/
 .coverage
 
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
 # Python specific
 *.pyc
 __pycache__/
@@ -51,6 +46,8 @@ __pycache__/
 *.pyd
 .Python
 *.so
+*.egg-info/
+.eggs/
 
 # Compressed files
 *.zip
