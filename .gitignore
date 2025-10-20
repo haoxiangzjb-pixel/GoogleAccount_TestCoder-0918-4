@@ -1,16 +1,18 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.backup
-*.lock.hcl
-.crash.log
-*.jar
-*.war
-*.ear
-hcl.log
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.swp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
