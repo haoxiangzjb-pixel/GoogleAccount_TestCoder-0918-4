@@ -1,8 +1,14 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.out
+
+# Dependencies
+build/
+dist/
 
 # Logs and temp files
 *.log
@@ -13,32 +19,24 @@
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+.env.*
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Compiled files
 *.pyc
-*.class
-*.o
-*.exe
-*.dll
+*.pyo
+.Python
 *.so
-*.a
-*.obj
-*.out
+*.dylib
+*.dll
 
 # Compressed files
 *.zip
