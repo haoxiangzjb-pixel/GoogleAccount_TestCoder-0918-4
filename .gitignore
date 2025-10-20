@@ -1,14 +1,23 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -24,40 +33,7 @@ node_modules/
 .vscode/
 .idea/
 
-# VBA/Excel specific
-*.bas
-*.vba
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.egg
-*.egg-info/
-dist/
-build/
-*.egg-info
-.installed.cfg
-*.egg-link
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
+# System files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 ```
