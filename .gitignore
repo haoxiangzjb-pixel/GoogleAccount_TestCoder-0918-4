@@ -1,9 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files with timestamps (likely generated)
-*config_*.ini
-```
+Nothing should be ignored based on the provided file changes. The added files (`fastapi_post_endpoint.py` and `itngh9i8f1.py`) are Python source code files, which should not be ignored according to the rules.
