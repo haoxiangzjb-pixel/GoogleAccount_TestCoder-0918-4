@@ -1,4 +1,32 @@
 ```
-# Docker compose files
-docker-compose-*.yml
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.auxlock
+
+# Temp files
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
 ```
