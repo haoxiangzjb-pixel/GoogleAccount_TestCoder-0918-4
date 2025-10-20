@@ -1,29 +1,9 @@
+```gitignore
+# PowerShell script backups/autosaves
+*.ps1~
+*~
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.dll
-*.so
-*.a
-*.lib
-*.out
 
-# Dependencies
-*.m
-*.mat
-*.fig
+Wait, let me reconsider - the files listed are `.ps1` files which are PowerShell script files (source code), not build artifacts or temporary files. Since these are source code files, they should not be ignored.
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# MATLAB specific
-*.fig
-*.mat
-```
+(empty - output nothing)
