@@ -1,44 +1,24 @@
 ```
-# OCaml build artifacts
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.exe
-*.out
-*.o
-*.a
-*.so
-*.dll
-*.dylib
-
-# OCaml dependency directories
-_dbuild/
-.opam/
-esy.lock/
-
-# General build directories
+# Jenkins artifacts
 build/
-dist/
 target/
+dist/
+*.war
+*.jar
+*.ear
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
 
 # Logs
 *.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
+.jenkins/
+jenkins/
 ```
