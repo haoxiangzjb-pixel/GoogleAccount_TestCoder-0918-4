@@ -1,4 +1,26 @@
 ```
-# PowerShell session files
-*.ps1
+# Dart/Flutter build artifacts
+.dart_tool/
+.packages
+*.dart.js
+*.js
+*.map
+build/
+.dart
+.flutter-plugins
+.flutter-plugins-dependencies
+.ios/
+.android/
+vscode/
+
+# Dependencies
+pubspec.lock
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
 ```
