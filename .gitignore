@@ -1,29 +1,45 @@
 ```
-# Python
+# Compiled and build artifacts
+*.pyc
 __pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
 *.pyc
 *.pyo
 *.pyd
 .Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
 
-# Testing
-*.py.class
-test_*.py
-tests/
+# Random generated files
+fastapi_endpoint_u19cvmyv_*.py
 ```
