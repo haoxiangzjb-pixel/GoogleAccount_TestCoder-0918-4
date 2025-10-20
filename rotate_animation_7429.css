@@ -1,0 +1,43 @@
+/* CSS Animation for Rotation */
+
+/* Define the rotation animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Apply the rotation animation to an element */
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 2s linear infinite;
+}
+
+/* Alternative: Faster rotation animation */
+.faster-rotation {
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  margin: 50px auto;
+  animation: rotate 0.5s linear infinite;
+}
+
+/* Alternative: Slower rotation animation */
+.slower-rotation {
+  width: 120px;
+  height: 120px;
+  background-color: #2ecc71;
+  margin: 50px auto;
+  animation: rotate 4s linear infinite;
+}
+
+/* Class for any element that needs rotation */
+.rotate {
+  animation: rotate 2s linear infinite;
+}
