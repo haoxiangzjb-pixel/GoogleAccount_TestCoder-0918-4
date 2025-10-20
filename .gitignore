@@ -1,8 +1,1 @@
-```
-# Executables
-find_max
-
-# Temporary files
-*.tmp
-*.txt
-```
+(todo-list-component.jsx is a source file, so no .gitignore rules needed)
