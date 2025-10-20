@@ -1,32 +1,22 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Assembly-specific
-*.asm~
+# Temporary Docker files
+Dockerfile_*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Dependency directories
+# Dependencies
 node_modules/
 venv/
 .venv/
@@ -37,12 +27,15 @@ dist/
 build/
 target/
 .gradle/
-julia-*/
-zig*/
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
