@@ -1,43 +1,80 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbs
-*.wsf
-*.xlsm
-*.xlsb
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
 
-# Python build artifacts
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Dependencies
+dist/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
-*.temp
-
-# Environment files
-.env
-.env.local
-*.env.*
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage reports
-.coverage
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
 coverage/
 htmlcov/
+.coverage
 
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
+# Haskell specific
+*.dyn_o
+*.dyn_hi
+*.p_o
+*.p_hi
+*.s
+*.hc
+*.hcr
+*.chs.h
+*.chi
+*.prof
+*.vix
+*.tix
+*.eventlog
+*.dump-*
+*.stack-work/
+cabal-dev/
+dist-newstyle/
+.cabal-sandbox/
+cabal.sandbox.config
+*.ghc.environment
+*.ghc.environment.~1~
+*.ghci.conf
+*.ghci_history
+*.ghci
+*.hi-boot
+*.hie
+*.hcr
+*.hcr-boot
+*.hcr-boot~
+*.hcr~
+*.hc-boot
+*.hc-boot~
+*.hc~
+*.hi~
+*.hie~
+*.dyn_o~
+*.dyn_hi~
+*.p_o~
+*.p_hi~
+*.s~
+*.hc~
+*.hcr~
+*.chs.h~
+*.chi~
+*.prof~
+*.vix~
+*.tix~
+*.eventlog~
+*.dump-*~
 ```
