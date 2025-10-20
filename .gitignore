@@ -1,28 +1,22 @@
-```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-.julia-*/
-deps/
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.julia/config/
-.julia/logs/
-
-# Environment
-.env
-.env.local
-*.env.*
+```json
+{
+  "title": "The Silent Forest",
+  "author": "Elena Rivers",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "The Awakening",
+      "content": "In the depths of the ancient forest, where sunlight barely penetrated the thick canopy, something stirred. The trees had stood for centuries, their roots intertwined with secrets long forgotten by the outside world. But now, a new presence had awakened, one that would change everything.",
+      "characters": ["Mira", "The Guardian"],
+      "location": "Whispering Woods"
+    },
+    {
+      "chapter": 2,
+      "title": "The First Step",
+      "content": "Mira stepped carefully through the undergrowth, her senses heightened by the strange energy that seemed to pulse through the forest. She had come seeking answers, but what she found instead was a path that had not been walked in decades. The Guardian's voice echoed in her mind, guiding her forward.",
+      "characters": ["Mira", "The Guardian"],
+      "location": "Whispering Woods"
+    }
+  ]
+}
 ```
