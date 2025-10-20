@@ -1,13 +1,11 @@
 ```
 # Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+*.pyc
+__pycache__/
 
 # Dependencies
-target/
-.libs/
+.venv/
+venv/
 
 # Logs and temp files
 *.log
@@ -23,30 +21,16 @@ target/
 .vscode/
 .idea/
 
-# Backup and temp files
-*~
-*.bak
-*.backup
-*.swp
-*.swo
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
 ```
