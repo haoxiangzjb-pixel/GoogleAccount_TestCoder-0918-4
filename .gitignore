@@ -1,6 +1,6 @@
 # Compiled and build artifacts
 *.pyc
-__pycache__/
+*.class
 *.o
 *.obj
 *.exe
@@ -8,8 +8,6 @@ __pycache__/
 *.so
 *.a
 *.out
-*.class
-*.jar
 *.zip
 *.gz
 *.tar
@@ -37,24 +35,13 @@ __pycache__/
 node_modules/
 venv/
 .venv/
-julia-*/
-zig*/
-target/
-.gradle/
-
-# Build output directories
+__pycache__/
 dist/
 build/
-.coverage
-coverage/
-htmlcov/
 .mypy_cache/
 .pytest_cache/
-
-# Environment and config files
-.env
-.env.local
-.env.*
+target/
+.gradle/
 
 # Editors and IDEs
 .vscode/
@@ -64,6 +51,12 @@ htmlcov/
 *.log
 *.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment files
+.env
+.env.local
+.env.*
+
+# Coverage and test output
+coverage/
+htmlcov/
+.coverage
