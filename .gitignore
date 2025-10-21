@@ -1,27 +1,66 @@
-```
-# Dependencies
-node_modules/
-
-# Logs
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 *.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
+*.tmp
 *.swp
 *.swo
-*.tmp
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Build artifacts
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
 dist/
 build/
-*.js.map
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Package manager
-package-lock.json
-```
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
