@@ -1,34 +1,13 @@
-```
-# Compiled and build artifacts
-*.js.map
-*.min.js
-dist/
-build/
-
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Compression files
+#Compiled and build artifacts
+*.pyc
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
 *.zip
 *.gz
 *.tar
@@ -51,4 +30,34 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+*.log
+*.tmp
+*.swp
+*.swo
+*.env
+*.env.*
+*.DS_Store
+Thumbs.db
+coverage/
+htmlcov/
+.cov
+.coverage
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.julia/
+.julia/
+.zig/
+.julia/
+.julia/
+
+#Editors
+.vscode/
+.idea/
