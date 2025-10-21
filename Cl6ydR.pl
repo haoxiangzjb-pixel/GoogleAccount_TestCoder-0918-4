@@ -2,7 +2,7 @@
 use strict;
 use warnings;
 
-# Check if a filename is provided
+# Check if a filename was provided
 if (@ARGV != 1) {
     print "Usage: $0 <filename>\n";
     exit 1;
@@ -24,22 +24,20 @@ my %word_count;
 
 # Read the file line by line
 while (my $line = <$fh>) {
-    # Convert to lowercase and split into words
-    # This regex matches sequences of alphanumeric characters and apostrophes
-    my @words = $line =~ /\b[\w']+\b/g;
-    
-    # Count each word
-    foreach my $word (@words) {
-        $word_count{$word}++;
+    # Convert to lowercase and extract words (alphanumeric characters and apostrophes)
+    $line = lc($line);
+    while ($line =~ /(\w+(?:'\w+)?)/g) {
+        $word_count{$1}++;
     }
 }
 
-# Close the file
 close($fh);
 
-# Print the word frequencies in descending order of count
+# Sort words by frequency (in descending order)
+my @sorted_words = sort { $word_count{$b} <=> $word_count{$a} } keys %word_count;
+
 print "Word frequencies in '$filename':\n";
 print "-" x 40 . "\n";
-for my $word (sort { $word_count{$b} <=> $word_count{$a} } keys %word_count) {
+foreach my $word (@sorted_words) {
     printf "%-20s : %d\n", $word, $word_count{$word};
 }
