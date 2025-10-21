@@ -1,48 +1,13 @@
-```fsharp
-# Build artifacts
+# Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
-*.o
 *.out
-*.pyc
-*.class
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-dist/
-build/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-.env
-.env.local
-*.env.*
-
-# Logs and coverage
-*.log
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -65,4 +30,35 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Coverage and test output
+coverage/
+htmlcov/
+.coverage

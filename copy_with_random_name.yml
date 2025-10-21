@@ -1,0 +1,9 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy file with random name
+      copy:
+        src: source_file.txt
+        dest: "/workspace/random_file_{{ 100000 | random }}.txt"
+      delegate_to: localhost
