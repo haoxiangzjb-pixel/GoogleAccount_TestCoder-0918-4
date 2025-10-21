@@ -1,38 +1,66 @@
-```
-# Dart/Flutter
-.dart_tool/
-.dart_server/
-.ports
-.buildlog
-.packages
-.pub-cache/
-.pub/
-*.pem
-*.key
-*.crt
-*.p12
-*.mobileprovision
-*.lock
-*.tmp
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Dependencies
-pubspec.lock
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# IDE
+#Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Logs
 *.log
+*.tmp
 
-# Environment
+#Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# OS generated files
+#System files
 .DS_Store
 Thumbs.db
-```
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
