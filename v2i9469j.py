@@ -1,0 +1,31 @@
+from django.shortcuts import render
+from django.http import HttpResponse
+
+def sample_view(request):
+    """
+    A Django view that renders a template
+    """
+    context = {
+        'title': 'Sample Page',
+        'message': 'Welcome to our Django application!',
+        'items': ['Item 1', 'Item 2', 'Item 3']
+    }
+    
+    return render(request, 'sample_template.html', context)
+
+# Alternative view example with more functionality
+def another_view(request):
+    """
+    Another example of a Django view with conditional logic
+    """
+    import datetime
+    
+    context = {
+        'current_time': datetime.datetime.now(),
+        'user_authenticated': request.user.is_authenticated if hasattr(request, 'user') else False
+    }
+    
+    # Render different templates based on some condition
+    template_name = 'dashboard.html' if context['user_authenticated'] else 'guest_welcome.html'
+    
+    return render(request, template_name, context)
