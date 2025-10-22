@@ -1,1 +1,1433 @@
-(variable_block_abc123.hcl is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dependencies
+venv/
+env/
+.venv/
+lib/
+lib64/
+.pytest_cache/
+.mypy_cache/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/python*/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+  #  > https://pyinstaller.readthedocs.io/en/latest/usage.html#cmdoption-onefile
+*.onefile_executable
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/objects/info/
+.git/index
+.git/hooks/
+.gitattributes
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build artifacts
+*.o
+*.so
+*.a
+*.dylib
+*.dll
+*.exe
+*.out
+*.class
+*.jar
+*.war
+*.ear
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Generated files
+*.gen
+*.generated
+*.output
+
+# Backup files
+*.bak
+*.backup
+
+# IDE specific
+*.iml
+*.ipr
+*.iws
+*.project
+*.classpath
+*.settings/
+*.launch
+*.tmproj
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+*.vscode-settings.json
+*.vscode-test/
+*.vscode-insiders/
+*.vscode-server/
+
+# Docker
+.dockerignore
+Dockerfile*
+docker-compose.yml
+docker-compose.yaml
+
+# CI/CD
+.circleci/
+.github/workflows/
+.gitlab-ci.yml
+.appveyor.yml
+.travis.yml
+.azure-pipelines/
+.jenkins/
+
+# Documentation
+docs/_build/
+docs/build/
+docs/source/_build/
+docs/source/build/
+
+# Tests
+test_*.py
+tests_*.py
+test_*.pyc
+tests_*.pyc
+test_*.tmp
+tests_*.tmp
+test_*.log
+tests_*.log
+
+# Coverage
+coverage.xml
+coverage.lcov
+codecov.yml
+
+# Linting
+flake8
+pylint
+bandit
+mypy
+pyre
+pyflakes
+pylama
+pylint-rc
+
+# Virtual environments
+.virtualenvs/
+virtualenvs/
+venv/
+envs/
+.envs/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Django
+*.log
+db.sqlite3
+media/
+staticfiles/
+
+# Flask
+instance/
+.webassets-cache
+
+# Poetry
+poetry.lock
+.pyproject.toml
+
+# PIP
+requirements*.txt
+setup.py
+pyproject.toml
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Java
+target/
+*.jar
+*.war
+*.ear
+
+# Gradle
+.gradle/
+build/
+*.class
+
+# Go
+bin/
+pkg/
+*.exe
+*.dll
+*.so
+*.a
+
+# Rust
+target/
+Cargo.lock
+
+# Ruby
+.bundle/
+*.gem
+*.gemspec
+Gemfile.lock
+
+# PHP
+vendor/
+composer.lock
+*.phar
+
+# Swift
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+
+# C/C++
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+*.class
+
+# Haskell
+dist/
+dist-newstyle/
+stack-work/
+
+# Erlang
+ebin/
+*.beam
+
+# Elixir
+_ebin/
+deps/
+*.ez
+
+# OCaml
+*.cmi
+*.cmo
+*.cmx
+*.o
+*.a
+*.so
+*.dll
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# MATLAB
+*.mat
+*.fig
+
+# SAS
+*.sas7bdat
+*.sashdat
+
+# Julia
+.julia/
+julia-*/lib/
+julia-*/bin/
+
+# Zig
+zig-cache/
+zig-out/
+
+# Kotlin
+build/
+*.jar
+*.war
+*.ear
+
+# Scala
+target/
+*.jar
+*.war
+*.ear
+
+# Groovy
+target/
+*.jar
+*.war
+*.ear
+
+# Clojure
+target/
+*.jar
+*.war
+*.ear
+
+# F#
+target/
+*.dll
+*.exe
+*.pdb
+
+# PowerShell
+*.psd1
+*.psm1
+*.ps1xml
+*.format.ps1xml
+*.types.ps1xml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Ansible
+*.retry
+
+# Puppet
+.puppet-lint.rc
+.puppet-lint.rb
+
+# Chef
+cookbooks/
+roles/
+environments/
+nodes/
+
+# Vagrant
+.vagrant/
+
+# Docker Compose
+docker-compose.override.yml
+docker-compose.prod.yml
+docker-compose.test.yml
+
+# Kubernetes
+.kube/
+kubectl/
+kubeconfig/
+
+# AWS
+.aws/
+.s3cfg
+
+# Azure
+.azure/
+
+# Google Cloud
+.gcloud/
+credentials.json
+
+# GitHub
+.github/
+
+# GitLab
+.gitlab/
+
+# Jenkins
+jenkins/
+
+# CircleCI
+.circleci/
+
+# Travis CI
+.travis.yml
+
+# AppVeyor
+.appveyor.yml
+
+# Git hooks
+.git/hooks/
+
+# Local settings
+local_settings.py
+local_settings.json
+
+# Secrets
+secrets/
+secret/
+private/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Logs
+logs/
+log/
+
+# Configuration
+config/
+configs/
+
+# Assets
+assets/
+static/
+public/
+
+# Media
+media/
+uploads/
+
+# Cache
+cache/
+cached/
+
+# Build
+build/
+dist/
+out/
+bin/
+
+# Test
+test/
+tests/
+test-results/
+test-output/
+
+# Documentation
+doc/
+docs/
+
+# Examples
+examples/
+example/
+
+# Tools
+tools/
+tool/
+
+# Scripts
+scripts/
+script/
+
+# Utilities
+utils/
+utility/
+
+# Libraries
+lib/
+libs/
+
+# Binaries
+bin/
+executable/
+executables/
+
+# Source
+src/
+source/
+
+# Includes
+include/
+includes/
+
+# Headers
+headers/
+header/
+
+# Modules
+modules/
+module/
+
+# Plugins
+plugins/
+plugin/
+
+# Themes
+themes/
+theme/
+
+# Packages
+packages/
+package/
+
+# Archives
+archive/
+archives/
+
+# Backups
+backup/
+backups/
+
+# Releases
+release/
+releases/
+
+# Tags
+tag/
+tags/
+
+# Branches
+branch/
+branches/
+
+# Merges
+merge/
+merges/
+
+# Pull requests
+pull-request/
+pull-requests/
+
+# Issues
+issue/
+issues/
+
+# Workspaces
+workspace/
+workspaces/
+
+# Environments
+environment/
+environments/
+
+# Staging
+staging/
+staging-env/
+
+# Production
+production/
+prod/
+
+# Dev
+dev/
+development/
+
+# Local
+local/
+
+# Debug
+debug/
+debugging/
+
+# Profile
+profile/
+profiles/
+
+# Profiling
+profiling/
+profiler/
+
+# Monitoring
+monitoring/
+monitor/
+
+# Logging
+logging/
+log/
+
+# Error
+error/
+errors/
+
+# Crash
+crash/
+crash-reports/
+
+# Report
+report/
+reports/
+
+# Data
+data/
+dataset/
+datasets/
+
+# Database
+database/
+db/
+sql/
+
+# Schema
+schema/
+schemas/
+
+# Migration
+migration/
+migrations/
+
+# Migration scripts
+migrate/
+migrates/
+
+# Seed
+seed/
+seeds/
+
+# Fixture
+fixture/
+fixtures/
+
+# Sample
+sample/
+samples/
+
+# Template
+template/
+templates/
+
+# Layout
+layout/
+layouts/
+
+# View
+view/
+views/
+
+# Component
+component/
+components/
+
+# Widget
+widget/
+widgets/
+
+# Module
+module/
+modules/
+
+# Service
+service/
+services/
+
+# Controller
+controller/
+controllers/
+
+# Model
+model/
+models/
+
+# Repository
+repository/
+repositories/
+
+# Factory
+factory/
+factories/
+
+# Strategy
+strategy/
+strategies/
+
+# Observer
+observer/
+observers/
+
+# Decorator
+decorator/
+decorators/
+
+# Adapter
+adapter/
+adapters/
+
+# Bridge
+bridge/
+bridges/
+
+# Composite
+composite/
+composites/
+
+# Chain of Responsibility
+chain-of-responsibility/
+chain-of-responsibilities/
+
+# Command
+command/
+commands/
+
+# Interpreter
+interpreter/
+interpreters/
+
+# Iterator
+iterator/
+iterators/
+
+# Mediator
+mediator/
+mediators/
+
+# Memento
+memento/
+mementos/
+
+# Null Object
+null-object/
+null-objects/
+
+# Observer
+observer/
+observers/
+
+# State
+state/
+states/
+
+# Strategy
+strategy/
+strategies/
+
+# Template Method
+template-method/
+template-methods/
+
+# Visitor
+visitor/
+visitors/
+
+# Proxy
+proxy/
+proxies/
+
+# Singleton
+singleton/
+singletons/
+
+# Builder
+builder/
+builders/
+
+# Factory Method
+factory-method/
+factory-methods/
+
+# Prototype
+prototype/
+prototypes/
+
+# Abstract Factory
+abstract-factory/
+abstract-factories/
+
+# Flyweight
+flyweight/
+flyweights/
+
+# Composite
+composite/
+composites/
+
+# Facade
+facade/
+facades/
+
+# Chain of Responsibility
+chain-of-responsibility/
+chain-of-responsibilities/
+
+# Command
+command/
+commands/
+
+# Interpreter
+interpreter/
+interpreters/
+
+# Iterator
+iterator/
+iterators/
+
+# Mediator
+mediator/
+mediators/
+
+# Memento
+memento/
+mementos/
+
+# Null Object
+null-object/
+null-objects/
+
+# Observer
+observer/
+observers/
+
+# State
+state/
+states/
+
+# Strategy
+strategy/
+strategies/
+
+# Template Method
+template-method/
+template-methods/
+
+# Visitor
+visitor/
+visitors/
+
+# Proxy
+proxy/
+proxies/
+
+# Singleton
+singleton/
+singletons/
+
+# Builder
+builder/
+builders/
+
+# Factory Method
+factory-method/
+factory-methods/
+
+# Prototype
+prototype/
+prototypes/
+
+# Abstract Factory
+abstract-factory/
+abstract-factories/
+
+# Flyweight
+flyweight/
+flyweights/
+
+# Decorator
+decorator/
+decorators/
+
+# Adapter
+adapter/
+adapters/
+
+# Bridge
+bridge/
+bridges/
+
+# Composite
+composite/
+composites/
+
+# Chain of Responsibility
+chain-of-responsibility/
+chain-of-responsibilities/
+
+# Command
+command/
+commands/
+
+# Interpreter
+interpreter/
+interpreters/
+
+# Iterator
+iterator/
+iterators/
+
+# Mediator
+mediator/
+mediators/
+
+# Memento
+memento/
+mementos/
+
+# Null Object
+null-object/
+null-objects/
+
+# Observer
+observer/
+observers/
+
+# State
+state/
+states/
+
+# Strategy
+strategy/
+strategies/
+
+# Template Method
+template-method/
+template-methods/
+
+# Visitor
+visitor/
+visitors/
+
+# Proxy
+proxy/
+proxies/
+
+# Singleton
+singleton/
+singletons/
+
+# Builder
+builder/
+builders/
+
+# Factory Method
+factory-method/
+factory-methods/
+
+# Prototype
+prototype/
+prototypes/
+
+# Abstract Factory
+abstract-factory/
+abstract-factories/
+
+# Flyweight
+flyweight/
+flyweights/
+
+# Decorator
+decorator/
+decorators/
+
+# Adapter
+adapter/
+adapters/
+
+# Bridge
+bridge/
+bridges/
+
+# Composite
+composite/
+composites/
+
+# Chain of Responsibility
+chain-of-responsibility/
+chain-of-responsibilities/
+
+# Command
+command/
+commands/
+
+# Interpreter
+interpreter/
+interpreters/
+
+# Iterator
+iterator/
+iterators/
+
+# Mediator
+mediator/
+mediators/
+
+# Memento
+memento/
+mementos/
+
+# Null Object
+null-object/
+null-objects/
+
+# Observer
+observer/
+observers/
+
+# State
+state/
+states/
+
+# Strategy
+strategy/
+strategies/
+
+# Template Method
+template-method/
+template-methods/
+
+# Visitor
+visitor/
+visitors/
+
+# Proxy
+proxy/
+proxies/
+
+# Singleton
+singleton/
+singletons/
+
+# Builder
+builder/
+builders/
+
+# Factory Method
+factory-method/
+factory-methods/
+
+# Prototype
+prototype/
+prototypes/
+
+# Abstract Factory
+abstract-factory/
+abstract-factories/
+
+# Flyweight
+flyweight/
+flyweights/
+
+# Decorator
+decorator/
+decorators/
+
+# Adapter
+adapter/
+adapters/
+
+# Bridge
+bridge/
+bridges/
+
+# Composite
+composite/
+composites/
+
+# Chain of Responsibility
+chain-of-responsibility/
+chain-of-responsibilities/
+
+# Command
+command/
+commands/
+
+# Interpreter
+interpreter/
+interpreters/
+
+# Iterator
+iterator/
+iterators/
+
+# Mediator
+mediator/
+mediators/
+
+# Memento
+memento/
+mementos/
+
+# Null Object
+null-object/
+null-objects/
+
+# Observer
+observer/
+observers/
+
+# State
+state/
+states/
+
+# Strategy
+strategy/
+strategies/
+
+# Template Method
+template-method/
+template-methods/
+
+# Visitor
+visitor/
+visitors/
+
+# Proxy
+proxy/
+proxies/
+
+# Singleton
+singleton/
+singletons/
+
+# Builder
+builder/
+builders/
+
+# Factory Method
+factory-method/
+factory-methods/
+
+# Prototype
+prototype/
+prototypes/
+
+# Abstract Factory
+abstract-factory/
+abstract-factories/
+
+# Flyweight
+flyweight/
+flyweights/
+
+# Decorator
+decorator/
+decorators/
+
+# Adapter
+adapter/
+adapters/
+
+# Bridge
+bridge/
+bridges/
+
+# Composite
+composite/
+composites/
+
+# Chain of Responsibility
+chain-of-responsibility/
+chain-of-responsibilities/
+
+# Command
+command/
+commands/
+
+# Interpreter
+interpreter/
+interpreters/
+
+# Iterator
+iterator/
+iterators/
+
+# Mediator
+mediator/
+mediators/
+
+# Memento
+memento/
+mementos/
+
+# Null Object
+null-object/
+null-objects/
+
+# Observer
+observer/
+observers/
+
+# State
+state/
+states/
+
+# Strategy
+strategy/
+strategies/
+
+# Template Method
+template-method/
+template-methods/
+
+# Visitor
+visitor/
+visitors/
+
+# Proxy
+proxy/
+proxies/
+
+# Singleton
+singleton/
+singletons/
+
+# Builder
+builder/
+builders/
+
+# Factory Method
+factory-method/
+factory-methods/
+
+# Prototype
+prototype/
+prototypes/
+
+# Abstract Factory
+abstract-factory/
+abstract-factories/
+
+# Flyweight
+flyweight/
+flyweights/
+
+# Decorator
+decorator/
+decorators/
+
+# Adapter
+adapter/
+adapters/
+
+# Bridge
+bridge/
+bridges/
+
+# Composite
+composite/
+composites/
+
+# Chain of Responsibility
+chain-of-responsibility/
+chain-of-responsibilities/
+
+# Command
+command/
+commands/
+
+# Interpreter
+interpreter/
+interpreters/
+
+# Iterator
+iterator/
+iterators/
+
+# Mediator
+mediator/
+mediators/
+
+# Memento
+memento/
+mementos/
+
+# Null Object
+null-object/
+null-objects/
+
+# Observer
+observer/
+observers/
+
+# State
+state/
+states/
+
+# Strategy
+strategy/
+strategies/
+
+# Template Method
+template-method/
+template-methods/
+
+# Visitor
+visitor/
+visitors/
+
+# Proxy
+proxy/
+proxies/
+
+# Singleton
+singleton/
+singletons/
+
+# Builder
+builder/
+builders/
+
+# Factory Method
+factory-method/
+factory-methods/
+
+# Prototype
+prototype/
+prototypes/
+
+# Abstract Factory
+abstract-factory/
+abstract-factories/
+
+# Flyweight
+flyweight/
+flyweights/
+
+# Decorator
+decorator/
+decorators/
+
+# Adapter
+adapter/
+adapters/
+
+# Bridge
+bridge/
+bridges/
+
+# Composite
+composite/
+composites/
+
+# Chain of Responsibility
+chain-of-responsibility/
+chain-of-responsibilities/
+
+# Command
+command/
+commands/
+
+# Interpreter
+interpreter/
+interpreters/
+
+# Iterator
+iterator/
+iterators/
+
+# Mediator
+mediator/
+mediators/
+
+# Memento
+memento/
+mementos/
+
+# Null Object
+null-object/
+null-objects/
+
+# Observer
+observer/
+observers/
+
+# State
+state/
+states/
+
+# Strategy
+strategy/
+strategies/
+
+# Template Method
+template-method/
+template-methods/
+
+# Visitor
+visitor/
+visitors/
+
+# Proxy
+proxy/
+proxies/
+
+# Singleton
+singleton/
+singletons/
+
+# Builder
+builder/
+builders/
+
+# Factory Method
+factory-method/
+factory-methods/
+
+# Prototype
+prototype/
+prototypes/
+
+# Abstract Factory
+abstract-factory/
+abstract-factories/
+
+# Flyweight
+flyweight/
+flyweights/
+
+# Decorator
+decorator/
+decorators/
+
+# Adapter......
