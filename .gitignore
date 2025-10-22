@@ -1,1 +1,11 @@
-Nothing should be ignored in this case, as only a Ruby source file (`person_class.rb`) was added without any build artifacts, dependencies, or temporary files.
+# Generated files
+*.json
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
