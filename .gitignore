@@ -1,8 +1,2 @@
-```
-# GraphQL schema files are source code - don't ignore them
-# schema.graphql
-# a55e81bb6193cbc1.graphql
-
-# No build artifacts, dependencies, or temp files detected in changes
-# Only GraphQL schema files were added, which are source files
-```
+.gitlab-ci.yml
+test_job_0152d7a68296.yml
