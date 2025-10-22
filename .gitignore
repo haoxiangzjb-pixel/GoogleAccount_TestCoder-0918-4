@@ -1,3 +1,11 @@
-```
+# Shell script files
+*.sh
 
-```
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
