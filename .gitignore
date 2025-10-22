@@ -1,42 +1,11 @@
-```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-build/
-dist/
-*.egg
-
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV/
-
-# IDE
+# Erlang/Elixir files
+*.beam
+*.dump
+ebin/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
