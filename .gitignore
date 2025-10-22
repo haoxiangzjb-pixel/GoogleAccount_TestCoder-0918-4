@@ -1,54 +1,62 @@
-```
-# Compiled Python files
+#Compiled and build artifacts
 *.pyc
-__pycache__/
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Logs
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 *.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-*.pyc
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+#Dependencies
+venv/
+.venv/
 __pycache__/
-*.pyo
-*.pyd
-
-# Distribution / packaging
 dist/
 build/
-*.egg
-*.egg-info/
-*.whl
-.Python
-
-# Testing
-.pytest_cache/
+target/
+.gradle/
+.julia/
+.julia-*/
+.jl/
+julia-*/
+zig*/
+#Editors and IDEs
+.vscode/
+.idea/
+#Environment files
+.env
+.env.local
+.env.*
+#Coverage and test artifacts
+.coverage
+coverage/
+htmlcov/
 .mypy_cache/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-```
+.pytest_cache/
