@@ -1,32 +1,24 @@
-```
-# Julia specific
-*.ji
-*.jl.c
-*.jl.o
-*.jl.so
-*.jl.dylib
-*.jl.dll
-*.jl.lib
-*.jl.a
-*.jl.obj
-*.jl.out
-
-# Julia build artifacts
-.julia/
-__pycache__/
-*.snoop
-
-# Julia package manager
-.julia/packages/
-.julia/compiled/
-.julia/logs/
-
-# Julia temporary files
-temp_*.jl
+```  
+#Compiled and build artifacts
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# System files
-.DS_Store
-Thumbs.db
+#Environment
+.env
+.env.local
+.env.*
+#Editors
+.vscode/
+.idea/
 ```
