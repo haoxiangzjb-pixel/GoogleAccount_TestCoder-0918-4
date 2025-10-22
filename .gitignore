@@ -1,13 +1,59 @@
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+  #  > https://pyinstaller.readthedocs.io/en/latest/usage.html#cmdoption-onefile
+*.onefile_executable
+
+# Logging
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Coverage
+/htmlcov/
+/.coverage
+/.coverage.*
+/coverage.xml
+xmlcov.xml
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -30,39 +76,3 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-*.log
-*.tmp
-*.swp
-*.swo
-*.env
-*.env.*
-.env
-.env.local
-.DS_Store
-Thumbs.db
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.target/
-.julia/
-.julia/
-julia-*/
-zig*/
-target/
-.gradle/
-
-# Editors and IDEs
-.vscode/
-.idea/
-
-# Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
-.pytest_cache/
-.mypy_cache/
