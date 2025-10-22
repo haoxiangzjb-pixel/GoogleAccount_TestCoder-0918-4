@@ -1,5 +1,2 @@
-(jsiquwcgbc.py is a source file, so no .gitignore rules needed)
-
-```python
-
-```
+.tmp
+*.ps1
