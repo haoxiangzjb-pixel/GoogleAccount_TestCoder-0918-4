@@ -1,9 +1,13 @@
-```
 #Compiled and build artifacts
-*.beam
-*.exs
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
 #Dependencies
-deps/
+.venv/
+venv/
+node_modules/
 #Logs and temp files
 *.log
 *.tmp
@@ -15,4 +19,3 @@ deps/
 #Editors
 .vscode/
 .idea/
-```
