@@ -1,4 +1,8 @@
-function solve_quadratic(a::Float64, b::Float64, c::Float64)
+function solve_quadratic(a, b, c)
+    """
+    Solves a quadratic equation of the form ax^2 + bx + c = 0
+    Returns the roots of the equation
+    """
     # Calculate the discriminant
     discriminant = b^2 - 4*a*c
     
@@ -10,15 +14,17 @@ function solve_quadratic(a::Float64, b::Float64, c::Float64)
     elseif discriminant == 0
         # One real root
         root = -b / (2*a)
-        return (root,)
+        return (root, root)
     else
         # Complex roots
         real_part = -b / (2*a)
         imaginary_part = sqrt(-discriminant) / (2*a)
-        return (complex(real_part, imaginary_part), complex(real_part, -imaginary_part))
+        root1 = complex(real_part, imaginary_part)
+        root2 = complex(real_part, -imaginary_part)
+        return (root1, root2)
     end
 end
 
 # Example usage:
-# result = solve_quadratic(1.0, -5.0, 6.0)
-# println(result)
+# result = solve_quadratic(1, -5, 6)  # x^2 - 5x + 6 = 0
+# println("Roots: ", result)
