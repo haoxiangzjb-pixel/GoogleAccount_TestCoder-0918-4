@@ -1,46 +1,38 @@
-```
-# Kubernetes/Docker related
+# Frontend source files
+*.jsx
+*.js
+*.ts
+*.tsx
+*.css
+*.scss
+*.sass
+*.less
+*.json
 *.yaml
 *.yml
-
-# If this is a Kubernetes project with potential build artifacts
-build/
+*.toml
+*.md
+*.txt
+*.cfg
+*.ini
+*.env
+.env.local
+.env.*
+# Build artifacts
 dist/
-target/
-
-# Editor/IDE files
-.vscode/
-.idea/
+build/
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Dependency directories (if any package managers are used)
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-.julia/
-zig*/
-julia-*/
-
+# Editors
+.vscode/
+.idea/
 # System files
 .DS_Store
 Thumbs.db
-
 # Compressed files
 *.zip
 *.gz
@@ -64,4 +56,201 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+# IDE specific
+*.swp
+*.swo
+# Environment files
+.env
+.env.local
+.env.*
+# Binary files
+*.exe
+*.dll
+*.so
+*.dylib
+*.class
+*.o
+*.obj
+*.a
+*.out
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+mypy_cache/
+.coverage
+# Generated files
+*.min.js
+*.min.css
+*.map
+# Image files (not ignored)
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+# *.bmp
+# *.webm
+# Other common ignores
+*.lock
+*.bak
+*.old
+*.orig
+*.rej
+*.patch
+# Docker
+.dockerignore
+Dockerfile
+# Git
+.gitattributes
+.gitignore
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+.appveyor.yml
+.azure-pipelines.yml
+# Documentation
+README.md
+LICENSE
+CHANGELOG.md
+CONTRIBUTING.md
+# Configuration files
+*.conf
+*.config
+*.properties
+*.settings
+# Node.js
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.nyc_output/
+.n......
