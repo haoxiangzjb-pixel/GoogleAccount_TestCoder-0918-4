@@ -1,13 +1,2 @@
 ```
-# PowerShell script backup files
-*.ps1~
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# System files
-.DS_Store
-Thumbs.db
 ```
