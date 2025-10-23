@@ -1,22 +1,2 @@
-```
-# Process output files
-*.txt
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-```
+# Source files only - no build artifacts, dependencies, or temp files
+# No .gitignore needed for this project as only source files were added/modified
