@@ -1,4 +1,10 @@
-# Compiled and build artifacts
+# Environment and build artifacts
+.env
+.env.local
+.env.*
+*.env.*
+
+# Compiled and binary files
 *.pyc
 *.class
 *.o
@@ -8,41 +14,6 @@
 *.so
 *.a
 *.out
-*.cr
-
-# Dependencies and package directories
-venv/
-.venv/
-node_modules/
-target/
-.gradle/
-.julia/
-.julia-*/
-.zig/
-julia-*/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*.backup
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# Editors and IDEs
-.vscode/
-.idea/
-
-# Coverage and test output
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -65,3 +36,35 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Dependencies and package directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.julia/
+.julia-*/
+.julia-v*/
+.julia-cache/
+.julia-tmp/
+.julia-temp/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
+.pytest_cache/
+.mypy_cache/
+.pytest_cache/
