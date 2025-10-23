@@ -41,19 +41,23 @@ target/
 *.env.*
 .env
 .env.local
-.DS_Store
-Thumbs.db
-.coverage
-coverage/
-htmlcov/
-.mypy_cache/
-.pytest_cache/
-__pycache__/
-.julia/
-.julia/
-.zig/
+*.env
+#Dependencies
 .venv/
 venv/
 node_modules/
-.idea/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia-*/
+.julia*/
+.julia*/
+.zig*/
+.target/
+.gradle/
+#Editors and IDEs
 .vscode/
+.idea/
+#System files
+.DS_Store
+Thumbs.db
