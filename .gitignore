@@ -1,3 +1,7 @@
-```
-*.ex
+```gitignore
+# Process data files
+*.csv
+
+# PowerShell execution artifacts
+*.tmp
 ```
