@@ -1,3 +1,11 @@
 ```
+# HTML files (if generated)
+*.html
 
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
