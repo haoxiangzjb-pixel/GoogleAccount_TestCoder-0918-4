@@ -1,1 +1,51 @@
-Nothing to ignore - the added file 'disk_usage_check.sh' is a shell script source file and should be tracked in version control.
+```
+# PowerShell and shell script related
+UserInfo_*.ps1
+generate_user_info_script.sh
+get_current_user_info.ps1
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Build directories
+dist/
+build/
+*.egg
+*.whl
+
+# Virtual environments
+venv/
+.venv/
+env/
+.venv*/
+```
