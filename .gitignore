@@ -1,17 +1,1 @@
-```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Generated files
-pymongo_2rdryrn8.py
-pymongo_insert_script.py
-```
+Nothing should be ignored based on the provided file changes. The added file 'c1a397aa757b2acc.cpp' is a source code file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the change list that would warrant adding ignore rules.
