@@ -1,3 +1,29 @@
-(random_1760815277087595334.lua is a single generated/unique filename that doesn't represent a pattern to ignore - it's just one specific file that was added, and since it's a source code file (.lua) that appears to be intentionally created, it should not be ignored)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+*.exe
 
-(empty - no .gitignore content needed)
+# Dependencies
+vendor/
+*.mod
+*.sum
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
