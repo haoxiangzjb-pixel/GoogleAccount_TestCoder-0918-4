@@ -1,1 +1,66 @@
-(binary_classifier_model_2f8a4e9b.py is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# Configuration files
+*.yaml
+*.yml
+
+# Environment and sensitive files
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies and build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+dist/
+build/
+target/
+.venv/
+venv/
+.env
+.env.local
+*.env.*
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+zig-cache/
+julia-*/
+
+# System files
+.DS_Store
+Thumbs.db
+*.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+Thumbs.db
+*:*
+*?
+```
