@@ -1,4 +1,27 @@
 ```
-# Docker-related
-Dockerfile.goapp
+# Build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.out
+
+# Dependencies
+.zigmod/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
