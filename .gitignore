@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided file changes. The added files (`fastapi_post_endpoint.py` and `itngh9i8f1.py`) are Python source code files, which should not be ignored according to the rules.
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+*.m
+*.mat
+*.fig
+*.p
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MATLAB specific
+*.fig
+*.mat
+*.p
+```
