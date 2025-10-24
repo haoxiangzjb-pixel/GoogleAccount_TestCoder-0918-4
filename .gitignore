@@ -1,18 +1,1 @@
-```
-# Output files
-output_*.txt
-
-# Compiled binaries
-*.o
-*.obj
-*.exe
-*.out
-
-# Temp files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-```
+Nothing to ignore - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files.
