@@ -1,5 +1,9 @@
-(date-format.pipe.ts is a source file, so no ignores needed)
+```
+# Kubernetes/Docker artifacts
+*.yaml
+*.yml
+*.json
 
-```ts
-
+# If this is a Kubernetes manifest, preserve the specific file
+# Note: This ignores all yaml files, but k8s manifests are typically not source code
 ```
