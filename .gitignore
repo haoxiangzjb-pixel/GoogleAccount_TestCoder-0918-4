@@ -1,38 +1,25 @@
 ```
-# Compiled and build artifacts
-*.solc
-*.bin
-*.abi
-*.json # if solidity build artifacts
+# SQL files
+*.sql
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# Distribution artifacts
-dist/
-build/
-target/
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
