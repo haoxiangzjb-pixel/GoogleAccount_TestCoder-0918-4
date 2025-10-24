@@ -1,4 +1,12 @@
 ```
-# JSON data files
-*.json
+# Compiled and build artifacts
+*.ex~
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
 ```
