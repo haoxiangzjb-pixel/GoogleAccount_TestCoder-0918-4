@@ -1,0 +1,19 @@
+[application]
+name = "RandomApp"
+version = "3.2.1"
+debug = true
+
+[database]
+host = "internal.db.net"
+port = 5432
+username = "dbuser"
+password = "dbpass123"
+database_name = "random_app_db"
+
+[logging]
+level = "debug"
+file = "debug.log"
+
+[server]
+host = "0.0.0.0"
+port = 3000

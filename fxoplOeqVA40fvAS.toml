@@ -1,0 +1,19 @@
+[application]
+name = "Base64App"
+version = "8.4.5"
+debug = false
+
+[database]
+host = "cloud.db.server"
+port = 3306
+username = "clouduser"
+password = "cloudpass"
+database_name = "base64_app_db"
+
+[logging]
+level = "info"
+file = "app_info.log"
+
+[server]
+host = "10.10.10.10"
+port = 3030

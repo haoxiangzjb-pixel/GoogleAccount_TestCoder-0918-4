@@ -1,0 +1,19 @@
+[application]
+name = "MD5App"
+version = "6.2.3"
+debug = false
+
+[database]
+host = "remote.db.server"
+port = 3306
+username = "remoteuser"
+password = "remotepass"
+database_name = "md5_app_db"
+
+[logging]
+level = "warning"
+file = "warning.log"
+
+[server]
+host = "172.16.0.50"
+port = 5050

@@ -1,0 +1,19 @@
+[application]
+name = "NewApp"
+version = "11.7.8"
+debug = true
+
+[database]
+host = "new.db.server"
+port = 5432
+username = "newuser"
+password = "newpass"
+database_name = "new_app_db"
+
+[logging]
+level = "info"
+file = "app_info.log"
+
+[server]
+host = "10.0.0.100"
+port = 5050

@@ -1,0 +1,19 @@
+[application]
+name = "UUIDApp"
+version = "5.1.2"
+debug = true
+
+[database]
+host = "backup.db.net"
+port = 5432
+username = "backupuser"
+password = "backuppass"
+database_name = "uuid_app_db"
+
+[logging]
+level = "info"
+file = "app_info.log"
+
+[server]
+host = "10.0.0.1"
+port = 7070

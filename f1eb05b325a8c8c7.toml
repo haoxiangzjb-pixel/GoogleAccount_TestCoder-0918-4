@@ -1,0 +1,19 @@
+[application]
+name = "OpenSSLApp"
+version = "12.8.9"
+debug = false
+
+[database]
+host = "ssl.db.server"
+port = 3306
+username = "ssluser"
+password = "sslpass"
+database_name = "openssl_app_db"
+
+[logging]
+level = "debug"
+file = "debug.log"
+
+[server]
+host = "172.16.100.10"
+port = 4040

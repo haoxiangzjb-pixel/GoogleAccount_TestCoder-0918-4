@@ -1,0 +1,19 @@
+[application]
+name = "FinalApp"
+version = "10.6.7"
+debug = false
+
+[database]
+host = "final.db.server"
+port = 3306
+username = "finaluser"
+password = "finalpass"
+database_name = "final_app_db"
+
+[logging]
+level = "error"
+file = "error.log"
+
+[server]
+host = "192.168.100.1"
+port = 1010
