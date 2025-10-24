@@ -1,17 +1,1 @@
-```
-# Log files
-*.log
-
-# Temporary and generated files
-*.tmp
-*.swp
-*.swo
-
-# Perl-specific
-*.pl~
-
-# Stats and error files
-*stats*.txt
-*stats*.pl
-error_*.txt
-```
+Nothing to output - the change list contains only a source code file (.rs) which should not be ignored.
