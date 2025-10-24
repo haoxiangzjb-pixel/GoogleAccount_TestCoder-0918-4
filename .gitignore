@@ -1,45 +1,58 @@
 ```
-# Jenkins artifacts
-Jenkinsfile~
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
-# Dependencies (if any detected)
-node_modules/
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
 venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Build artifacts (if any detected)
-dist/
-build/
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# System files
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
 .DS_Store
 Thumbs.db
+
+# VSCode
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Icon?
+```
+
+Wait, let me reconsider. The added files are just JSON config files and a Python script - no build artifacts, dependencies, or temporary files that need ignoring. The current .gitignore has only `*.log` which is reasonable to keep.
+
+Actually, looking again at the added files: `aolupo27qh.json`, `generate_random_config.py`, `server-config.json` - these are all source/config files, no build artifacts or dependencies. The current .gitignore with just `*.log` is appropriate and I should preserve it.
+
+```
+*.log
 ```
