@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore since the only change is adding a single Fortran source file (.f90) which is source code and should not be ignored.
+(an empty response - no build artifacts, dependencies, or temp files detected, only a Python source file was added)
