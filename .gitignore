@@ -1,4 +1,22 @@
 ```
-# CI/CD
-.github/workflows/
+# Thrift generated files
+*.py
+*.js
+*.java
+*.cpp
+*.h
+*.rb
+*.php
+*.go
+*.mli
+*.ml
+*.erl
+*.hrl
+*.c
+*.s
+*.sln
+*.csproj
+*.vcxproj
+*.vcxproj.filters
+gen-*/
 ```
