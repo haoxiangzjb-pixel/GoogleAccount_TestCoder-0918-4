@@ -1,1 +1,44 @@
-Nothing to ignore - the change list contains only a source code file (.rb) and no build artifacts, dependencies, or temp files.
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+.julia/
+julia-*/
+deps/
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Julia specific
+*.jl.cov
+*.jl.mem
+.JuliaProject
+.JuliaEnvironment
+```
