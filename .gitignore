@@ -1,21 +1,38 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
+```
+# Compiled and build artifacts
+*.js.map
+*.min.js
+dist/
+build/
 *.o
 *.obj
-*.class
-#Dependencies
-.venv/
-venv/
+*.out
+
+# Dependencies
 node_modules/
-#Logs and temp files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-#Environment
+*.swo
+
+# Environment
 .env
 .env.local
-.env.
-#Editors
+.env.*
+
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
