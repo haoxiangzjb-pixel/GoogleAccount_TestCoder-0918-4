@@ -1,46 +1,55 @@
 ```
-# Dependencies
-node_modules/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-.env.*
-# Editors
-.vscode/
-.idea/
-# Build artifacts
-dist/
-build/
-target/
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-venv/
-.venv/
-# Java
+# Compiled and build artifacts
 *.class
 *.jar
 *.war
 *.ear
-*.war
-*.ear
-*.class
-.gradle/
-# C/C++
 *.o
 *.obj
 *.so
-*.a
 *.dll
 *.exe
-# Go
 *.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Build directories
+build/
+dist/
+out/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
 # Compressed files
 *.zip
 *.gz
