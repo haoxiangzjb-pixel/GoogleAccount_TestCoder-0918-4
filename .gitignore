@@ -1,33 +1,29 @@
 ```
-# Compiled and build artifacts
-*.fsx~
-*.fsi~
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
+# Kubernetes/YAML deployment files
+*.yaml
+*.yml
 
-# Dependencies
-.paket/
-.packages/
-bin/
-obj/
+# If this is a Node.js project
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
+# Logs
+*.log
+
 # Environment
 .env
 .env.local
 *.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
