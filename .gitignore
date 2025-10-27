@@ -1,9 +1,1 @@
-```
-# Docker compose files
-docker-compose-*.yml
-
-# Environment
-.env
-.env.local
-.env.*
-```
+Nothing should be ignored based on the provided file changes. The added file `hello_world_12345.html` is a source file and should not be ignored.
