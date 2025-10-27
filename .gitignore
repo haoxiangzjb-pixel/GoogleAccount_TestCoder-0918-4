@@ -1,3 +1,65 @@
-Nothing should be ignored in this case, as the added files are both Python source files (.py) which are source code and should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding ignore rules.
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
+*.tmp
+*.out
+*.bin
+*.obj
+*.o
 
-Output: (empty - no .gitignore content needed)
+# Simulation and synthesis tools
+sim/
+syn/
+work/
+*.pb
+*.jou
+*.str
+*.srp
+*.asdb
+*.gld
+*.dsn
+*.mr
+*.nlf
+*.svf
+*.bit
+*.bin
+*.mcs
+*.elf
+
+# Common temp files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
+*.lst
+*.wlf
+
+# IDE specific
+.vscode/
+.idea/
+*.swo
+*.swn
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and test results
+coverage/
+htmlcov/
+*.gcda
+*.gcno
+*.gcov
+*.profdata
+*.profraw
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
