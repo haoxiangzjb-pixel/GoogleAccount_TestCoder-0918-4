@@ -1,27 +1,5 @@
-```
-# Compiled and build artifacts
-*.beam
-*.app
-*.app.src
-ebin/
-_build/
+(factorial_method.rb is a source file, so no .gitignore rules needed)
 
-# Dependencies
-deps/
-_rebar/
-.rebar3/
+```ruby
 
-# Logs and temp files
-*.log
-erl_crash.dump
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
