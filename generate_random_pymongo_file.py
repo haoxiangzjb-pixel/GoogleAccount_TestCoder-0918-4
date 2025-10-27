@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""
+Script to generate a randomly named Python file containing PyMongo code
+"""
+
+import random
+import string
+import os
+
+def generate_random_filename():
+    """Generate a random Python filename"""
+    random_name = ''.join(random.choices(string.ascii_lowercase + string.digits, k=10))
+    return f"{random_name}.py"
+
+def create_pymongo_script(filename):
+    """Create a PyMongo script with the given filename"""
+    pymongo_code = '''#!/usr/bin/env python3
+"""
+PyMongo script to insert a document into MongoDB
+"""
+
+from pymongo import MongoClient
+import random
+import string
+
+def generate_random_collection_name():
+    """Generate a random collection name"""
+    return 'collection_' + ''.join(random.choices(string.ascii_lowercase + string.digits, k=8))
+
+def insert_document():
+    # Connect to MongoDB (assumes MongoDB is running locally on default port 27017)
+    client = MongoClient('mongodb://localhost:27017/')
+    
+    # Create/access a database
+    db = client['test_database']
+    
+    # Generate a random collection name
+    collection_name = generate_random_collection_name()
+    collection = db[collection_name]
+    
+    # Create a sample document to insert
+    document = {
+        'name': 'John Doe',
+        'email': 'john.doe@example.com',
+        'age': 30,
+        'city': 'New York',
+        'random_id': ''.join(random.choices(string.ascii_letters + string.digits, k=10)),
+        'timestamp': '2023-01-01T00:00:00Z'
+    }
+    
+    # Insert the document
+    result = collection.insert_one(document)
+    
+    print(f"Document inserted with ID: {result.inserted_id}")
+    print(f"Collection name: {collection_name}")
+    print(f"Database name: {db.name}")
+    
+    # Close the connection
+    client.close()
+
+if __name__ == "__main__":
+    insert_document()
+'''
+    
+    with open(filename, 'w') as f:
+        f.write(pymongo_code)
+    
+    print(f"PyMongo script saved to: {filename}")
+
+if __name__ == "__main__":
+    random_filename = generate_random_filename()
+    create_pymongo_script(random_filename)
+    print(f"Created randomly named PyMongo file: {random_filename}")
