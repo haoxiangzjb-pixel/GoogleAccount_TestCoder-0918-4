@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added files ('ppmqlbnw.m' and 'sine_plot.m') are source code files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.ex
+*.exs
+_ebuild/
+_build/
+
+# Dependencies
+deps/
+elixir_ls/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+```
