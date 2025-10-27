@@ -1,4 +1,11 @@
 ```
-# PowerShell session files
-*.ps1
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
 ```
