@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Vue component file which is source code.
+```
+# VBA files
+*.vba
+```
