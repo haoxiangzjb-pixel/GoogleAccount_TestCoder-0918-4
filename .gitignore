@@ -1,1 +1,27 @@
-(restart_service_playbook_7392.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes, so output nothing)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```
