@@ -1,4 +1,3 @@
 ```
-# Protocol buffer files
-*.proto
+*.xml
 ```
