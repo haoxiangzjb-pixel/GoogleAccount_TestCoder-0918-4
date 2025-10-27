@@ -1,17 +1,19 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+circle_area
+*.o
+*.obj
+*.mod
+*.exe
+*.out
+
+# Dependencies
+*.mod/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
