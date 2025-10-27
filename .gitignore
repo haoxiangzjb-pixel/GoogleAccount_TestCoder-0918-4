@@ -1,6 +1,25 @@
-# Generated Lua script - no need to ignore
-
-Since the only added file is a `.lua` script (`add_889231.lua`), which is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes, the `.gitignore` should remain empty.
-
 ```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
