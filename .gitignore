@@ -1,31 +1,5 @@
-```
-# Temporary files
-*.tmp
-tmp.*
+(button-shadow-style-23847.css is a source file, so no .gitignore content needed)
 
-# Compiled and build artifacts
-*.fsxproj
-*.fsproj
-*.dll
-*.exe
-*.out
+```gitignore
 
-# Dependencies
-.paket/
-packages/
-node_modules/
-
-# Logs and temp files
-*.log
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
