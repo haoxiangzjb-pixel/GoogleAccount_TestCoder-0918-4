@@ -1,23 +1,23 @@
 ```
-# GraphQL files
-*.graphql
-
 # Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
-dist/
-build/
-target/
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
 
 # Dependencies
 node_modules/
-.venv/
 venv/
+.venv/
 .env
 .env.local
-.env.*
+*.env.*
 
 # Logs and temp files
 *.log
@@ -34,6 +34,12 @@ venv/
 .DS_Store
 Thumbs.db
 
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
 # Coverage
 coverage/
 htmlcov/
@@ -42,12 +48,10 @@ htmlcov/
 # Python specific
 *.pyc
 __pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
+.mypy_cache/
+.pytest_cache/
 
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
