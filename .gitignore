@@ -1,12 +1,86 @@
 ```
-# PowerShell temporary files
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
 *.tmp
-*.temp
+*.out
+*.bin
+*.hex
+*.bit
+*.bitx
+*.jou
+*.pb
 
-# Randomly generated datetime files
-datetime_*.ps1
-current_datetime_*.ps1
+# Simulation and synthesis tool outputs
+sim/
+syn/
+impl/
+work/
+*.db
+*.dcp
+*.edf
+*.edn
+*.ngc
+*.ngd
+*.ngr
+*.pad
+*.par
+*.pcf
+*.sdf
+*.sdc
+*.ucf
+*.ut
+*.xco
+*.xise
+*.xmsgs
+*.xrpt
+
+# Common build artifacts
+build/
+dist/
+target/
+*.so
+*.a
+*.lib
+*.dll
+*.exe
+*.obj
+*.o
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
 
 # Logs
 *.log
+*.jou
+*.xrpt
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
