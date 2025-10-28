@@ -1,19 +1,6 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.css.gz
-*.css.br
-
-# Logs and temp files
+# Temporary files
 *.tmp
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+*.temp
+*.pp
 ```
