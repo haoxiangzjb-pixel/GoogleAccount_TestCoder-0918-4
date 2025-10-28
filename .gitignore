@@ -1,8 +1,1 @@
-```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-.terraform/
-```
+Nothing to output - the added file 'wxuajrxzou.py' is a source code file and should not be ignored.
