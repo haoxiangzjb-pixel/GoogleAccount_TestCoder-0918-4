@@ -1,45 +1,44 @@
-```
-# Compiled and build artifacts
-*.exe
+```fsharp
+# F# build artifacts
 *.dll
-*.so
-*.a
-*.obj
-*.out
+*.exe
+*.pdb
+*.cache
+*.compiled
+*.fsi
+*.fsx
+*.fsscript
+
+# Build directories
 bin/
 obj/
+out/
 
 # Dependencies
-node_modules/
-venv/
-.venv/
 packages/
+.nuget/
+paket-files/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor files
+.vs/
+.vshistory/
 .vscode/
-.idea/
 *.userprefs
-*.suo
 *.user
+*.suo
+*.userosscache
+*.sln.docstates
 
 # OS generated files
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# Build outputs
-dist/
-build/
-target/
-out/
 ```
