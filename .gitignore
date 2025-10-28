@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The file 'FILFoNAuMl.m' appears to be a source code file (likely MATLAB/Octave) and should not be added to .gitignore.
+```graphql
+# GraphQL files should not be ignored as they are source code
+```
