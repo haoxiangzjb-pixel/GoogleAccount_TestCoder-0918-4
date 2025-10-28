@@ -1,12 +1,67 @@
-```toml
-# Configuration file
-app_config.toml
 ```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-Wait, I need to reconsider. The file `app_config.toml` is a source/config file that was added, not a build artifact or temporary file. According to rule #7, I should not ignore source code or config files unless they are clearly generated or sensitive. Since there's no indication this is generated or sensitive, it should NOT be ignored.
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-Actually, looking at the added files again: `app_config.toml` appears to be a legitimate configuration file that should be tracked in version control, not ignored.
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-Since the change list contains only a source/config file (`.toml`) and no build artifacts, dependencies, or temp files, the output should be empty.
+# Environment
+.env
+.env.local
+*.env.*
 
-(empty — output nothing)
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Python specific
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
