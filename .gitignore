@@ -1,2 +1,36 @@
 ```
+# Data files
+*.csv
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+pipenv/
+.Python
+*.so
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
