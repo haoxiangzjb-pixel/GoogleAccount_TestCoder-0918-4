@@ -1,17 +1,75 @@
 ```
-# Log files
-*.log
+# Compiled and build artifacts
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+*.pyc
+*.class
+*.o
+*.obj
 
-# Temporary and generated files
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+.julia/
+.zig/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 *.swo
 
-# Perl-specific
-*.pl~
+# Environment
+.env
+.env.local
+*.env.*
 
-# Stats and error files
-*stats*.txt
-*stats*.pl
-error_*.txt
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
