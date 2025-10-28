@@ -1,5 +1,13 @@
-# SQL files
-*.sql
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.out
+
+# Dependencies
+.gpr/
+obj/
 
 # Logs and temp files
 *.log
@@ -10,7 +18,7 @@
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
+```
