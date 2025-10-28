@@ -1,26 +1,29 @@
 ```
-# Build artifacts
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.exe
-*.out
-
-# Dependencies
-.zigmod/
-deps/
-
-# Logs and temp files
+# Log files
 *.log
-*.tmp
-*.swp
 
-# Editors
+# Process-specific log analysis files
+log_analysis_*.pl
+
+# Perl compilation artifacts (if any)
+*.plc
+*.plx
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
 .env
 .env.local
 *.env.*
