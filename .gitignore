@@ -1,25 +1,14 @@
-```python
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+```
+# JSON files that might be temporary or generated
+*.json
 
-# Dependencies
-.venv/
-venv/
+# Backup the original rule if it was intentional
+*.json
+```
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+Wait, let me reconsider. The JSON files shown (`7UIT2RgxPkm4.json`, `api_response.json`) appear to be data/response files that might be generated or temporary, but JSON files in general could be legitimate config/source files. Since these appear to be API response files or temporary data files, I'll add a more specific ignore:
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+```
+# Temporary API response files
+api_response.json
 ```
