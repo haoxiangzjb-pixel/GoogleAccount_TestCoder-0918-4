@@ -1,11 +1,30 @@
-# Erlang/Elixir files
-*.beam
-*.dump
-ebin/
+```
+# Database files
+*.db
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+```
