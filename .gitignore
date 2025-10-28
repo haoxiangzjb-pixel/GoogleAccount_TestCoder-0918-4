@@ -1,25 +1,27 @@
 ```
-# Compiled and build artifacts
-*.ex
-*.exs
-_ebuild/
-_build/
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-deps/
-elixir_ls/
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python virtual environments
+venv/
+.venv/
 ```
