@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added file 'disk_usage_check.sh' is a shell script source file, which should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
