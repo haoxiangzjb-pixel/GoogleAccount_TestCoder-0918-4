@@ -1,6 +1,1 @@
-```
-# CI/CD
-.gitlab-ci.yml
-gitlab-ci-*.yml
-test-config-*.yml
-```
+Nothing to ignore - the added file `mysql_query_dexgbbha.py` is a Python source file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
