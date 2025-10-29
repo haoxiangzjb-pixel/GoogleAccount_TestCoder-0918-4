@@ -1,73 +1,42 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# SQL query files - assuming this might generate temporary/query files
+*.sql
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# If there are any compiled/derived files from SQL processing
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files that might be generated during database operations
+*.tmp
+*.temp
+*.log
+
+# Environment files that might contain database credentials
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Cache directories that might be created
+.cache/
+__pycache__/
+*.pyc
 
-# Editors
+# Build/dist directories if this is part of a larger application
+dist/
+build/
+target/
+node_modules/
+venv/
+.venv/
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-.mypy_cache/
-.pytest_cache/
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
