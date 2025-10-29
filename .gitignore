@@ -1,5 +1,7 @@
-(button-style-3492.css is a source file, so no .gitignore rules needed)
-
-```css
-
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.asm
 ```
