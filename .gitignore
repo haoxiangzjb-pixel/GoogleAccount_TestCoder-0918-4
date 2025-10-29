@@ -1,31 +1,4 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js.map
-*.tsbuildinfo
-
-# Dependencies
-node_modules/
-
-# Editors
-.vscode/
-.idea/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Build outputs
-dist/
-build/
-target/
-out/
+# Compiled and build artifacts
+*.proto
 ```
