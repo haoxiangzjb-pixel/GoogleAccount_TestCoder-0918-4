@@ -1,1 +1,4 @@
-Nothing to ignore - only a Ruby source file was added.
+```
+# Configuration files
+*.json
+```
