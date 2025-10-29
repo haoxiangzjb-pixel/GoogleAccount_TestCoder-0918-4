@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.rb) and no build artifacts, dependencies, or temp files.
+Nothing should be ignored based on the provided file changes, as they are all source code files (.py and .ps1 extensions) without any build artifacts, dependencies, or temporary files.
