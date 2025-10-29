@@ -1,45 +1,11 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-pip-tools/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyo
-*.pyd
-.Python
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
 *.so
-*.egg-info/
-
-# FastAPI/ASGI
-*.db
-*.db-journal
-
+*.a
+*.out
 ```
