@@ -1,38 +1,27 @@
-```
-# Build artifacts
+```rust
+# Compiled and build artifacts
 *.o
 *.obj
-*.out
 *.exe
 *.dll
 *.so
 *.a
+*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
 target/
-.gradle/
+vendor/
+.cargo/
+.cargo-lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-*.tmp
-
-# Logs
-*.log
 
 # Environment
 .env
@@ -44,27 +33,11 @@ coverage/
 htmlcov/
 .coverage
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Rust-specific
+Cargo.lock
+**/target/
 ```
+
+Wait, I need to reconsider. The only file added is `ownership_demo.rs` which is a source code file. There are no build artifacts, dependency directories, or temporary files in the change list that would warrant adding ignore rules.
+
+(empty - output nothing)
