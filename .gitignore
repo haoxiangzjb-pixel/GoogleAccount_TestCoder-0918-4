@@ -1,9 +1,1 @@
-```
-# Zig installation directories
-zig-install/
-zig-linux-x86_64-0.11.0/
-zig-linux-x86_64-0.13.0/
-
-# Compressed archive
-zig.tar.xz
-```
+Nothing to ignore - the added file `tasks_list_001.md` is a markdown source file that should be tracked in version control.
