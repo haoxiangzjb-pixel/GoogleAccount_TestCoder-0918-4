@@ -1,3 +1,7 @@
-(jsjrpe0mwp.py and oj7ra8jctl.py are Python source files, so no .gitignore rules needed)
+```
+# Kubernetes/Docker artifacts
+*.yaml
+*.yml
 
-(jsjrpe0mwp.py and oj7ra8jctl.py are Python source files, so no .gitignore rules needed)
+# Original rules preserved
+```
