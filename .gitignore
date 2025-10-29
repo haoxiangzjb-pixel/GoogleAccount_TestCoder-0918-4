@@ -1,4 +1,13 @@
-```markdown
-JJm9pLhOWyLs.md
-README_content.md
+```
+# Database files
+*.db
+
+# Python compiled files
+*.pyc
+__pycache__/
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
