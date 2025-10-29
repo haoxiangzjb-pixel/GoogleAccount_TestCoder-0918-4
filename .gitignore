@@ -1,19 +1,28 @@
-```go
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-# Dependencies
-vendor/
-# Logs and temp files
+```
+# LaTeX build artifacts
+*.aux
 *.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-.env.*
-# Editors
-.vscode/
-.idea/
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.dvi
+*.ps
+*.pdf
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.pdfsync
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.xml
+*.synctex(busy)
 ```
