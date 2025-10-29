@@ -1,1 +1,7 @@
-Nothing should be ignored since the added files are Python source files (.py) which are source code and should be tracked in version control.
+```
+# SQL query files - assuming these might be generated
+*.sql
+
+# If this is a database project, you might want to be more specific
+# For now, treating as potentially generated content
+```
