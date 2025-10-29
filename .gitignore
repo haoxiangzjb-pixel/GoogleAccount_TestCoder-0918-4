@@ -1,44 +1,43 @@
-julia-1.9.3/
-*.so
-*.so.*
-*.ji
-*.log
-*.tmp
-*.swp
-.DS_Store
-Thumbs.db
-.env
-.env.local
-*.env.*
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-*.bak
-*.old
-~*
-# Build artifacts
-dist/
-build/
-target/
-*.class
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
+*.obj
+*.class
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
+
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.julia/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
 # Compressed files
 *.zip
 *.gz
@@ -62,3 +61,4 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
