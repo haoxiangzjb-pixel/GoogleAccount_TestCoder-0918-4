@@ -1,8 +1,15 @@
 ```
-# Swap result files
-swap_result_*.txt
+# Dependencies
+node_modules/
 
-# Temporary files
-*.tmp
-*.temp
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Package manager
+package-lock.json
 ```
