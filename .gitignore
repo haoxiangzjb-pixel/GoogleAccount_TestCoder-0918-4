@@ -1,1 +1,1 @@
-.schema_4425d08db7a9489c.graphql
+Nothing should be ignored based on the provided file changes. The added file `hello_12345.asm` is an assembly source code file, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
