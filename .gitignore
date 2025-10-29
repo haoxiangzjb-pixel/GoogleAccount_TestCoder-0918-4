@@ -1,26 +1,17 @@
 ```
-# Ada build artifacts
-*.adb~
-*.ali
+# Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.so
-*.dll
 *.exe
-
-# Parallel processing artifacts
-parallel_tasks/
-random_parallel_tasks_*.adb
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
 .gradle/
+target/
 
 # Logs and temp files
 *.log
@@ -36,16 +27,31 @@ target/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+
+# Node.js specific
+node_modules/
+
+# Compression files
 *.zip
 *.gz
 *.tar
