@@ -1,37 +1,30 @@
 ```
-# Compiled and build artifacts
-*.solc
-*.bin
-*.abi
-*.json # if solidity build artifacts
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
+# Script files (if they are temporary/generated)
+*.sh
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
 
-# Distribution artifacts
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
 dist/
 build/
 target/
