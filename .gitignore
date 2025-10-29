@@ -1,4 +1,5 @@
-```
-# Compiled and build artifacts
-*.ex
+(person.rb is a source file, so no .gitignore content is needed)
+
+```ruby
+
 ```
