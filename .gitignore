@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'p6khosm2gl.py' is a source code file and should not be added to .gitignore.
+Nothing should be ignored based on the provided file changes. The added files are all source code files (.m files, .txt) and there are no build artifacts, dependencies, or temporary files that need to be ignored.
