@@ -1,3 +1,9 @@
-(connection_c581c02f88a711d6.php and mysql_connection.php are source code files, so no additional ignores are needed beyond what's already in .gitignore, and the current .gitignore appears to be empty)
-
-(empty - output nothing)
+```
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+```
