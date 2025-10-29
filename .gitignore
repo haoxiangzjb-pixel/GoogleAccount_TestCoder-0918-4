@@ -1,23 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
+# Zig installation directories
+zig-install/
+zig-linux-x86_64-0.11.0/
+zig-linux-x86_64-0.13.0/
 
-# Dependencies
-.haskell-gi/
-.hie/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Compressed archive
+zig.tar.xz
 ```
