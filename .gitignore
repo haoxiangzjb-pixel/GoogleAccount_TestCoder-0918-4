@@ -1,7 +1,11 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.pp
+
+# Dependencies
+.julia/
+julia-*/
+zig*/
 
 # Logs and temp files
 *.log
