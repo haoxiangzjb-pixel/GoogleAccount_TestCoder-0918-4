@@ -1,7 +1,7 @@
-# Генерация случайного имени файла
-$randomFileName = "ProcessList_" + (Get-Random -Maximum 10000) + ".txt"
+# Generate a random filename
+$randomName = "processes_" + (Get-Random -Maximum 99999) + ".txt"
 
-# Получение списка процессов и сохранение в файл
-Get-Process | Out-File -FilePath $randomFileName
+# Get the list of processes and save to the randomly named file
+Get-Process | Out-File -FilePath $randomName
 
-Write-Output "Список процессов сохранен в файл: $randomFileName"
+Write-Output "Process list saved to file: $randomName"
