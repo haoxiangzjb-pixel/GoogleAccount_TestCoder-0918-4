@@ -1,18 +1,7 @@
 ```
-# Compiled and build artifacts
-*.pp
+# Configuration files
+*.yaml
+*.yml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Preserve any existing rules
 ```
