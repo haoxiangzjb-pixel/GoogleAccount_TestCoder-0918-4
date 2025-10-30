@@ -1,24 +1,14 @@
 ```
-# Compiled files
-*.mex*
+# Compiled and build artifacts
 *.o
 *.obj
-*.dll
-*.so
-*.a
-*.lib
-*.dylib
-*.exe
+*.out
 
-# MATLAB specific
-*.fig
-*.mat
-*.m~
-*~
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+*.swp
+*.swo
 ```
-`# MATLAB specific`
-`*.mex*`
-`*.fig`
-`*.mat`
-`*.m~`
-`*~`
