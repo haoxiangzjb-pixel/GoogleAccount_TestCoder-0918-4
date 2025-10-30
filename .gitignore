@@ -1,38 +1,47 @@
-# Frontend source files
-*.jsx
-*.js
-*.ts
-*.tsx
-*.css
-*.scss
-*.sass
-*.less
-*.json
-*.yaml
-*.yml
-*.toml
-*.md
-*.txt
-*.cfg
-*.ini
-*.env
-.env.local
-.env.*
-# Build artifacts
+```
+# Compiled and build artifacts
+*.class
+*.pyc
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
 dist/
 build/
-node_modules/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-# Editors
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Editors/IDE
 .vscode/
 .idea/
-# System files
+*.swp
+*.swo
+*.tmp
+
+# System/Environment
 .DS_Store
 Thumbs.db
+.env
+.env.local
+*.env.*
+
+# Logs and coverage
+*.log
+coverage/
+htmlcov/
+.coverage
+
 # Compressed files
 *.zip
 *.gz
@@ -56,201 +65,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-# Coverage and test artifacts
-coverage/
-htmlcov/
-.pytest_cache/
-.mypy_cache/
-# IDE specific
-*.swp
-*.swo
-# Environment files
-.env
-.env.local
-.env.*
-# Binary files
-*.exe
-*.dll
-*.so
-*.dylib
-*.class
-*.o
-*.obj
-*.a
-*.out
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-.pytest_cache/
-mypy_cache/
-.coverage
-# Generated files
-*.min.js
-*.min.css
-*.map
-# Image files (not ignored)
-# *.png
-# *.jpg
-# *.jpeg
-# *.gif
-# *.bmp
-# *.webm
-# Other common ignores
-*.lock
-*.bak
-*.old
-*.orig
-*.rej
-*.patch
-# Docker
-.dockerignore
-Dockerfile
-# Git
-.gitattributes
-.gitignore
-# CI/CD
-.github/
-.gitlab-ci.yml
-.travis.yml
-.appveyor.yml
-.azure-pipelines.yml
-# Documentation
-README.md
-LICENSE
-CHANGELOG.md
-CONTRIBUTING.md
-# Configuration files
-*.conf
-*.config
-*.properties
-*.settings
-# Node.js
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.nyc_output/
-.n......
+```
