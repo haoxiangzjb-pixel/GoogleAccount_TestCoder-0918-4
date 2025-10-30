@@ -1,5 +1,26 @@
-(recipe_12345.rb matches the pattern of a source/config file - it's a Ruby recipe file, which is source code, so no ignores are needed based on the change list containing only this source file)
+```
+# PowerShell temporary files
+date_time_output_*.ps1
 
-```ruby
+# Temporary/backup files
+*.tmp
+*~
+.swp
+.swo
 
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
