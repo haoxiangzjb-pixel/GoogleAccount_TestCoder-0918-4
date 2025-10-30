@@ -1,24 +1,31 @@
 ```
-# Compiled files
-*.mex*
-*.o
-*.obj
-*.dll
-*.so
-*.a
-*.lib
-*.dylib
-*.exe
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# MATLAB specific
-*.fig
-*.mat
-*.m~
-*~
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
 ```
-`# MATLAB specific`
-`*.mex*`
-`*.fig`
-`*.mat`
-`*.m~`
-`*~`
