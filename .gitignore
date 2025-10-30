@@ -1,7 +1,22 @@
 ```
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-*.png
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+julia-*/
+*.julia/
+.JuliaFormatter.toml
+.julia/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.jl.bak
+*.jl~
 ```
