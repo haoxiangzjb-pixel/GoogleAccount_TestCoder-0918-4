@@ -1,42 +1,4 @@
 ```
-# Configuration and deployment files
-*.yml
-*.yaml
-
-# Serverless framework
-.serverless/
-.sls/
-.scepter/
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies (if any are detected in future)
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts (if any are detected in future)
-dist/
-build/
-target/
+# Compiled and build artifacts
+*.fs
 ```
