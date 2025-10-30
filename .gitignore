@@ -1,35 +1,61 @@
 ```
-# Compiled and build artifacts
+# Ruby specific
+*.rbx
+*.rbc
+*.so
+*.o
 *.pyc
-__pycache__/
+*.pyo
+*.pyd
+*.class
+*.jar
+*.war
+*.ear
+*.dll
+*.so
+*.dylib
+*.exe
+*.out
 
-# Logs and temp files
+# Dependencies
+vendor/bundle/
+.bundle/
+lib/bundler/
+gems/
+pkg/
+
+# Logs
 *.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+log/
+tmp/
+logs/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+!.env.example
 
-# Coverage
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+target/
 coverage/
 htmlcov/
 .coverage
+*.gem
+Gemfile.lock
 
-# Dependency directories
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+# System
+.DS_Store
+Thumbs.db
 ```
