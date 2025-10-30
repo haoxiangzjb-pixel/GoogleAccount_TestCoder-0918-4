@@ -1,1 +1,5 @@
-(person_52880.rb is a source code file, so nothing needs to be ignored)
+```
+# Configuration files
+*.yaml
+*.yml
+```
