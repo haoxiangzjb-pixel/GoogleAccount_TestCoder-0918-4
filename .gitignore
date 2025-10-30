@@ -1,5 +1,14 @@
 ```
-# Configuration files
-*.yaml
-*.yml
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
