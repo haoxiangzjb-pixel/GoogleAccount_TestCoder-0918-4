@@ -1,0 +1,3 @@
+Este es un archivo de prueba.
+Contiene varias líneas de texto.
+Vamos a copiar este contenido a otro archivo con nombre aleatorio.
