@@ -17,12 +17,13 @@ venv/
 .venv/
 .env
 .env.local
-.env.*
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
@@ -37,15 +38,17 @@ coverage/
 htmlcov/
 .coverage
 
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
 # Build directories
 dist/
 build/
 target/
 .gradle/
-
-# Python specific
-.mypy_cache/
-.pytest_cache/
 
 # Compressed files
 *.zip
