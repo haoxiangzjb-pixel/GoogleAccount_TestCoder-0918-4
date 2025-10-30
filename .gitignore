@@ -1,44 +1,46 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.out
-*.so
-*.dll
-*.dylib
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.mex
 *.o
 *.obj
+*.out
 
-# Build artifacts
-build/
-dist/
-lib/
-deps/
+# Dependencies
+venv/
+.venv/
+env/
+.conda/
 
-# Environment
-.julia/
-.JuliaFormatter.toml.bak
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# Logs
-*.log
+# Environment
+.env
+.env.local
+*.env.*
 
-# System
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.zip
+
+# OS generated files
 .DS_Store
 Thumbs.db
-```
-
-Wait, I need to reconsider. The added files are just Julia source files (.jl), which are source code and should not be ignored. Let me check the rules again.
-
-Since the changes contain only source files (.jl files) and no build artifacts, dependencies, or temp files, the output should be empty.
-
-```julia
-
 ```
