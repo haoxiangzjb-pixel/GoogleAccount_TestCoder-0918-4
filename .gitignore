@@ -1,4 +1,8 @@
 ```
-# Generated/compiled files
-*.ts
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+hello
+Makefile.compilation
 ```
