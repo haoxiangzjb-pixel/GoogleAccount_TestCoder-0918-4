@@ -1,64 +1,36 @@
 ```
-# System files
-*.deb
-
-# Temp files
-*.tmp
-*.swp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-env/
-.venv.bak/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Build artifacts
+__pycache__/
+*.fs
+*.fsi
+*.fsproj
+*.ml
+*.mli
+*.cmo
+*.cmi
+*.cmx
+*.cma
+*.cmxa
+*.exe
+*.out
 *.o
 *.obj
-*.out
-*.exe
 *.dll
 *.so
 *.a
+*.lib
+*.dylib
+*.jar
+*.war
 *.class
-
-# Distribution / packaging
-.Python
-env/
-venv/
-.venv/
-.ENV
-bin/
-dist/
-build/
-*.egg-info/
-.eggs/
-.installed.cfg
-*.egg
-
-# Compression files
+*.jar
+*.class
+*.war
+*.ear
 *.zip
-*.gz
 *.tar
+*.gz
 *.tgz
 *.bz2
 *.xz
@@ -79,22 +51,41 @@ build/
 *.tar.xz
 *.tar.zst
 
-# Coverage reports
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+julia-*/
+zig*/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+.coverage
 coverage/
 htmlcov/
-.coverage
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# OS generated files
+dist/
+build/
+out/
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
 Thumbs.db
 ```
