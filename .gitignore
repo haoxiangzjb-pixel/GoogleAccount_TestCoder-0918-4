@@ -1,11 +1,1 @@
-```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.backup
-*.lock.hcl
-```
+Nothing to output - the added files are source code files (.m files) which should not be ignored.
