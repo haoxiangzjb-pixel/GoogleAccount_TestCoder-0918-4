@@ -1,39 +1,52 @@
-# Traffic Light Controller
+# Programa Haskell: Leitura de Entrada e Salvamento em Arquivo com Nome Aleatório
 
-This project implements a traffic light controller using a finite state machine in Verilog.
+Este projeto contém um programa Haskell que lê entrada do usuário e salva em um arquivo com nome aleatório.
 
-## Design Overview
+## Funcionalidade
 
-The traffic light controller manages two sets of lights:
-- North-South (NS) lights
-- East-West (EW) lights
+O programa:
+1. Solicita ao usuário que digite seu texto
+2. Lê todas as entradas do usuário até encontrar EOF (Ctrl+D no Linux/Mac ou Ctrl+Z no Windows)
+3. Gera um nome de arquivo aleatório combinando timestamp e um número aleatório
+4. Salva o conteúdo digitado no arquivo com nome gerado
+5. Informa ao usuário o nome do arquivo salvo
 
-Each set has three lights: Red, Yellow, and Green.
+## Estrutura do Nome do Arquivo
 
-## States
+O nome do arquivo é gerado no formato: `entrada_YYYYMMDD_HHMMSS_RRRR.txt`
+- `YYYYMMDD_HHMMSS`: Timestamp atual (ano, mês, dia, hora, minuto, segundo)
+- `RRRR`: Número aleatório entre 1000 e 9999
 
-The controller has four main states:
-1. **NS_GREEN**: North-South lights show Green, East-West lights show Red
-2. **NS_YELLOW**: North-South lights show Yellow, East-West lights show Red
-3. **EW_GREEN**: East-West lights show Green, North-South lights show Red
-4. **EW_YELLOW**: East-West lights show Yellow, North-South lights show Red
+## Como Executar
 
-## Timing
+Para compilar e executar o programa, você precisa ter o Glasgow Haskell Compiler (GHC) instalado:
 
-The duration for each state is controlled by a timer:
-- NS_GREEN_TIME: 5,000,000 clock cycles
-- NS_YELLOW_TIME: 1,000,000 clock cycles
-- EW_GREEN_TIME: 5,000,000 clock cycles
-- EW_YELLOW_TIME: 1,000,000 clock cycles
+```bash
+# Instale o GHC se ainda não tiver
+sudo apt install ghc
 
-## Light Encoding
+# Compile o programa
+ghc Main.hs
 
-Lights are encoded as 3-bit values (Red=bit[2], Yellow=bit[1], Green=bit[0]):
-- 3'b001 = Green
-- 3'b010 = Yellow
-- 3'b100 = Red
+# Execute o programa
+./Main
+```
 
-## Files
+## Exemplo de Uso
 
-- `traffic_light_controller.v`: Main traffic light controller module
-- `traffic_light_tb.v`: Testbench for the controller
+```
+Digite seu texto (pressione Ctrl+D para finalizar):
+Esta é uma linha de exemplo
+E esta é outra linha
+Conteúdo salvo no arquivo: entrada_20231030_143022_4587.txt
+```
+
+O conteúdo será salvo no arquivo gerado (no exemplo acima, `entrada_20231030_143022_4587.txt`).
+
+## Código Fonte
+
+O código faz uso dos seguintes módulos:
+- `System.Random`: Para gerar números aleatórios
+- `System.IO`: Para operações de entrada/saída
+- `Data.Time`: Para obter e formatar o timestamp
+- `Control.Monad`: Utilitários para computações monádicas
