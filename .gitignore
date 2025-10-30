@@ -1,1 +1,22 @@
-Nothing should be ignored since only a Fortran source file (.f90) was added, which is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pl
+
+# Dependencies
+julia-*/
+zig*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
