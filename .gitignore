@@ -1,1 +1,10 @@
-Nothing should be ignored based on the provided file changes. The added files ('calculate_mean.m' and 'vv99OznHXE.m') are MATLAB source files, which are source code files that should not be ignored.
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Tests
+.pytest_cache/
+```
