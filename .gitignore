@@ -1,1 +1,9 @@
-.nefDNFpCCx.pl
+```yaml
+# Deployment configurations
+*.yaml
+*.yml
+
+# Kubernetes manifests
+*.yaml
+*.yml
+```
