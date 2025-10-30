@@ -1,1 +1,3 @@
-Nothing should be ignored in this case, as the added file 'e1dk0yS6L6.go' is a source code file (.go extension) and no build artifacts, dependencies, or temporary files are present in the changes.
+(get_system_info.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
+
+# No changes needed - the added file is a source code file that should be tracked
