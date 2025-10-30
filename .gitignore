@@ -1,51 +1,16 @@
-# Fortran compiled files
+```
+# Compiled and build artifacts
 *.o
-*.mod
-*.s
-*.so
-*.a
+*.obj
 *.out
-*.exe
-*.dll
-*.dylib
-# Build directories
-build/
-dist/
+# Dependencies
+.nimble/
+nimcache/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 # Editors
 .vscode/
 .idea/
-# Environment files
-.env
-.env.local
-.env.*
-# System files
-.DS_Store
-Thumbs.db
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+```
