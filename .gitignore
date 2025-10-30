@@ -1,29 +1,11 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
+# User data files
+user_data.txt
 
-# System files
-.DS_Store
-Thumbs.db
+# Generated files
+68cd28af9cd0.txt
 ```
