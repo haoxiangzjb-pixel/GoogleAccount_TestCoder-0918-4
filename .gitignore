@@ -1,4 +1,1 @@
-```
-# Configuration files
-server_config_*.json
-```
+Nothing needs to be added to .gitignore for this change list. The added file `component_d7680f17ef65ba90.vue` is a source code file that should be tracked in version control.
