@@ -1,0 +1,4 @@
+Exceção capturada: java.lang.RuntimeException
+Mensagem: Esta é uma exceção de exemplo!
+StackTrace:
+  at ExceptionExample.main(ExceptionExample.java:12)
