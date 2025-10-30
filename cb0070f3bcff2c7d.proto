@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+// 定义状态码枚举
+enum StatusCode {
+  // 成功状态
+  SUCCESS = 0;           // 成功
+  
+  // 客户端错误
+  BAD_REQUEST = 400;     // 请求错误
+  UNAUTHORIZED = 401;    // 未授权
+  FORBIDDEN = 403;       // 禁止访问
+  NOT_FOUND = 404;       // 资源未找到
+  CONFLICT = 409;        // 冲突
+  VALIDATION_ERROR = 422; // 验证错误
+  
+  // 服务端错误
+  INTERNAL_ERROR = 500;  // 内部服务器错误
+  NOT_IMPLEMENTED = 501; // 未实现
+  BAD_GATEWAY = 502;     // 网关错误
+  SERVICE_UNAVAILABLE = 503; // 服务不可用
+  GATEWAY_TIMEOUT = 504; // 网关超时
+  
+  // 自定义业务状态码
+  USER_NOT_EXISTS = 1001; // 用户不存在
+  INVALID_CREDENTIALS = 1002; // 凭证无效
+  ACCOUNT_LOCKED = 1003; // 账户锁定
+  INSUFFICIENT_PRIVILEGES = 1004; // 权限不足
+  RATE_LIMIT_EXCEEDED = 1005; // 超出速率限制
+  SESSION_EXPIRED = 1006; // 会话过期
+}
