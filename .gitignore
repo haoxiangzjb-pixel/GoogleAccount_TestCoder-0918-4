@@ -1,18 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Backup files
-*~
-.#*
-```
+Nothing needs to be added to .gitignore for this change list. The file `variable_block_abc123.hcl` appears to be a source configuration file that should be tracked in version control.
