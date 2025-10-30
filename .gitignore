@@ -1,5 +1,11 @@
 ```
+# Generated from Thrift files
+*.thrift~
+*.thrift.bak
+
 # Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
 *.out
