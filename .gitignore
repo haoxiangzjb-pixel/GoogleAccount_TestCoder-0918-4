@@ -1,8 +1,1 @@
-```
-# JSON files that might be temporary/api responses
-*.json
-
-# If these are API response files, they should be ignored
-HJZyoItiWPPR.json
-api_response.json
-```
+Nothing should be ignored in this case, as only a source code file (.go) was added without any build artifacts, dependencies, or temporary files.
