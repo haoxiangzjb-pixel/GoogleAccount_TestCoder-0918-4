@@ -1,1 +1,25 @@
-Nothing should be ignored since the added file is a Python source file (.py) which is source code and should be tracked in version control.
+```
+# System files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# PowerShell
+*.ps1
+```
