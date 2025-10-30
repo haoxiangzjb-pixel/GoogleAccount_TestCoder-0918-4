@@ -1,12 +1,27 @@
 ```
-# Database files
-*.db
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Python compiled files
-*.pyc
-__pycache__/
+# Dependencies
+target/
+Cargo.lock
 
-# Environment files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
