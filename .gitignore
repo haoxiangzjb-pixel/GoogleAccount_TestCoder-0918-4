@@ -1,24 +1,30 @@
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-#Dependencies
-.venv/
-venv/
+```
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.tsbuildinfo
+dist/
+build/
+out/
+lib/
+
+# Dependencies
 node_modules/
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-#Environment
-.env
-.env.local
-.env.*
-#Editors
+
+# IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+.nyc_output/
+```
