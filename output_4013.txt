@@ -1,0 +1,5 @@
+Mensagem 1 de goroutine
+Mensagem 2 de goroutine
+Mensagem 3 de goroutine
+Mensagem 4 de goroutine
+Mensagem 5 de goroutine
