@@ -1,9 +1,1 @@
-```
-# Temporary files
-*.tmp
-temp_filename.txt
-
-# Compiled/Generated PHP files
-*.php~
-*.php.bak
-```
+Nothing should be ignored based on the provided file changes. The added file `productos_aleatorios.md` is a markdown source file that should be tracked in version control.
