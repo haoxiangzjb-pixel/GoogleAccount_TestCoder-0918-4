@@ -1,4 +1,4 @@
 ```
-# VBA files
-*.vba
+# Configuration files
+*.xml
 ```
