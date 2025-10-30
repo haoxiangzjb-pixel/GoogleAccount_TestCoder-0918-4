@@ -1,7 +1,1 @@
-```
-# JSON files that appear to be build artifacts or temporary files
-*.json
-
-# Backup the original rule
-*.log
-```
+Nothing should be ignored since only a Scala source file was added.
