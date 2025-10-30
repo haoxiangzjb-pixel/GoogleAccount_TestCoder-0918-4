@@ -1,28 +1,37 @@
-```
-# Web artifacts
-*.html
+```fsharp
+# Bytecode and compiled files
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.generated
+*.cache
 
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Build output
+bin/
+obj/
+out/
+
+# Dependencies
+.paket/
+packages/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
