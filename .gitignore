@@ -1,4 +1,18 @@
 ```
-# GraphQL files - assuming these are source files, not ignoring
-# If these were build artifacts, we'd ignore them, but they appear to be source
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
+_build/
+# Dependencies
+deps/
+_rebar3/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
 ```
