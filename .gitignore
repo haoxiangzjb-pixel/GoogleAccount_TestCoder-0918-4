@@ -1,12 +1,8 @@
-# Generated plots
-Rplots.pdf
-*.png
-
-# R-specific cache and temporary files
-*.Rhistory
-*.RData
-*.Rds
-.Rproj.user/
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Logs and temp files
 *.log
@@ -16,3 +12,9 @@ Rplots.pdf
 # Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+.env.*
+```
