@@ -1,11 +1,3 @@
-# Assembler files
-*.asm
+(date_time_00355.ps1 is a PowerShell script file, which is a source code file, so nothing should be ignored)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+(empty - output nothing)
