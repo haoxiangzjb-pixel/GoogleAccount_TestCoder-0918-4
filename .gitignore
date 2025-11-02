@@ -1,1 +1,1 @@
-Nothing to ignore - only a Ruby source file was added.
+Nothing needs to be added to .gitignore for this change list. The added file 'apache_install.pp' is a Puppet manifest file (source code) and should not be ignored.
