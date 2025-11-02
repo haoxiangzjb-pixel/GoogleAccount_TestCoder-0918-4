@@ -1,7 +1,62 @@
 ```
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-*.png
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Testing
+.nyc_output/
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# Package manager
+package-lock.json
+yarn.lock
+
+# Compiled JavaScript
+*.js.map
+
+# Mocha
+node_modules/.bin/_mocha
+node_modules/.bin/mocha
+node_modules/.package-lock.json
+
 ```
