@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The added file `word_freq_counter.pl` is a Perl source code file that should be tracked in version control.
+```
+# GraphQL schema files are source code - don't ignore them
+# schema.graphql and M9AmbiPDjEEyoFMz.graphql are project files
+```
