@@ -1,32 +1,42 @@
 ```
-# Compiled files
-*.beam
-*.app
-*.beam/
-*.app/
-
-# Erlang specific
-.eunit/
-.coverage/
-.erlang.cookie
+# Compressed files
+*.tar.gz
 
 # Dependencies
-rebar3/
-_rebuild/
-ebin/
+geckodriver*
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
 .DS_Store
 Thumbs.db
 ```
