@@ -2,12 +2,16 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.ali
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
-.gpr/
-obj/
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
@@ -18,7 +22,8 @@ obj/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
