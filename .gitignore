@@ -1,61 +1,39 @@
 ```
-# Ruby specific
-*.rbx
-*.rbc
-*.so
-*.o
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-*.class
-*.jar
-*.war
-*.ear
-*.dll
-*.so
-*.dylib
-*.exe
-*.out
+__pycache__/
+*.o
+*.obj
+*.rds
+*.RData
+*.rdb
+*.rdx
 
 # Dependencies
-vendor/bundle/
-.bundle/
-lib/bundler/
-gems/
-pkg/
+.Rprofile
+.Rproj.user/
+.Rhistory
+.Rdata
 
-# Logs
+# Logs and temp files
 *.log
-log/
-tmp/
-logs/
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 .env.*
-!.env.example
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*~
-.DS_Store
-Thumbs.db
 
-# Build artifacts
-build/
-dist/
-target/
-coverage/
-htmlcov/
-.coverage
-*.gem
-Gemfile.lock
-
-# System
-.DS_Store
-Thumbs.db
+# R-specific
+.Rproj.user/
+.Rhistory
+.Rdata
+.Ruserdata/
 ```
