@@ -1,5 +1,25 @@
-(nodejs-deployment.yaml is a configuration file, not a build artifact, dependency, or temp file - so no ignores needed)
+```
+# Gradle
+.gradle/
+build/
+dist/
 
-```text
+# Environment
+.env
+.env.local
+*.env.*
 
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
 ```
