@@ -1,27 +1,34 @@
 ```
 # Compiled and build artifacts
-*.nimble
-nimcache/
-*.out
-*.exe
-*.dll
-*.so
-*.a
+*.o
 *.obj
+*.out
 
 # Dependencies
-.nimble/
-nimble-cache/
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Generated files
-generated_*.nim
+# Go-specific
+*.a
+*.so
+*.dylib
+*.exe
+*.dll
 ```
