@@ -1,0 +1,9 @@
+:host {
+  display: block;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  padding: 20px;
+  min-height: calc(100vh - 120px);
+}
