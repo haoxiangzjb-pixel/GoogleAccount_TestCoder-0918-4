@@ -1,4 +1,27 @@
 ```
 # Compiled and build artifacts
-*.ex
+*.beam
+*.app
+*.so
+*.o
+*.obj
+
+# Dependencies
+deps/
+_build/
+ebin/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
