@@ -1,0 +1,40 @@
+{
+  "pedidoId": "PED-1762188733-8ukjTiu6ZfhTEAfa,
+  "dataPedido": "2025-11-03T16:52:13+00:00",
+  "cliente": {
+    "clienteId": "CLI-1488",
+    "nome": "João Silva",
+    "email": "joao.silva@example.com",
+    "endereco": {
+      "rua": "Rua das Flores",
+      "numero": "123",
+      "bairro": "Centro",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "01000-000"
+    }
+  },
+  "itens": [
+    {
+      "produtoId": "PROD-001",
+      "descricao": "Notebook Dell",
+      "quantidade": 1,
+      "precoUnitario": 3500.00,
+      "subtotal": 3500.00
+    },
+    {
+      "produtoId": "PROD-002",
+      "descricao": "Mouse sem fio",
+      "quantidade": 2,
+      "precoUnitario": 80.00,
+      "subtotal": 160.00
+    }
+  ],
+  "total": 3660.00,
+  "status": "em_processamento",
+  "pagamento": {
+    "metodo": "cartao_credito",
+    "status": "aprovado",
+    "transacaoId": "TRANS-497813"
+  }
+}
