@@ -1,3 +1,4 @@
 ```
-*.xml
+zig-out/
+*.zig.zig
 ```
