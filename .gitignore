@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes. The added files ('calculate_mean.m' and 'vv99OznHXE.m') are MATLAB source files, which are source code files that should not be ignored.
+```
+# YAML files that might be generated
+*.yaml
+*.yml
+
+# Keep the specific YAML files that were added
+!365c4cdbc1d1.yaml
+!ingress-resource.yaml
+```
