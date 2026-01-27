@@ -1,1 +1,14 @@
-Nothing should be ignored in this case, as only a source code file (`main.go`) was added without any build artifacts, dependencies, or temporary files.
+```
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
