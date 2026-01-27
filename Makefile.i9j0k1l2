@@ -1,0 +1,38 @@
+# Makefile for C++ project
+
+# Compiler and flags
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -pedantic
+LDFLAGS =
+
+# Project settings
+TARGET = my_program
+SRCDIR = src
+OBJDIR = obj
+SOURCES := $(wildcard $(SRCDIR)/*.cpp)
+OBJECTS := $(patsubst $(SRCDIR)/%.cpp,$(OBJDIR)/%.o,$(SOURCES))
+HEADERS := $(wildcard $(SRCDIR)/*.h)
+
+# Default target
+all: $(TARGET)
+
+# Build the executable
+$(TARGET): $(OBJECTS)
+	$(CXX) $(LDFLAGS) -o $@ $^
+
+# Compile source files to object files
+$(OBJDIR)/%.o: $(SRCDIR)/%.cpp
+	mkdir -p $(OBJDIR)
+	$(CXX) $(CXXFLAGS) -c -o $@ $<
+
+# Run tests (placeholder)
+test:
+	@echo "Running tests..."
+	# Add your test commands here
+	# ./run_tests.sh
+
+# Clean build artifacts
+clean:
+	rm -rf $(OBJDIR) $(TARGET)
+
+.PHONY: all test clean
