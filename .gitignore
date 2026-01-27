@@ -1,0 +1,7 @@
+```ada
+# Ada build artifacts
+*.ali
+*.o
+*.out
+obj/
+```
