@@ -1,4 +1,1 @@
-```
-# CI/CD
-.github/
-```
+Nothing should be ignored based on the provided file changes. The only added file is `sine_wave_plot.m` which appears to be a source code file (likely MATLAB/Octave) and does not fall under any of the categories that should be ignored according to the rules.
