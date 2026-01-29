@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The added file `script.ps1` is a PowerShell script source file, which should not be ignored according to the rules. Since there are no build artifacts, dependencies, or temporary files in the changes, no additional ignore rules are needed.
+(crystal)
