@@ -1,14 +1,42 @@
-```
-*.aux
+```swift
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.swiftpm/
+build/
+DerivedData/
+
+# Swift Package Manager
+Packages/
+.package.resolved
+
+# Compiled files
+*.o
+*.a
+*.dylib
+*.framework
+*.app
+*.ipa
+*.dSYM
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+Pods/
+Carthage/
 ```
