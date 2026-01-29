@@ -1,43 +1,53 @@
 ```
+# Puppet related
+*.pp.bak
+*.pp~
+
 # Temporary files
 *.tmp
-*.swp
-*.swo
-
-# Build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.pyc
-__pycache__/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+*.temp
+*~
+.swp
+.swo
 
 # Logs
 *.log
 
-# Coverage reports
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies and build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+dist/
+build/
+target/
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Editors
-.vscode/
-.idea/
-
-# System
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# IDE specific
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
 
 # Compressed files
 *.zip
