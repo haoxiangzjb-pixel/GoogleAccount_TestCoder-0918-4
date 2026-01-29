@@ -1,1 +1,30 @@
-Nothing should be ignored since only a Swift source file was added without any build artifacts, dependencies, or temporary files.
+```
+# PHP-related
+*.php~
+*.php.bak
+*.php.swp
+
+# General temp files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+vendor/
+node_modules/
+*.lock
+
+# Build artifacts
+dist/
+build/
+*.phar
+```
