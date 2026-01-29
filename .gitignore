@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore since only a Dart source file was added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Temporary shell scripts
+*_*.sh
+```
