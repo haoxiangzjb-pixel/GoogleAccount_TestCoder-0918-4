@@ -1,1 +1,13 @@
-Nothing needs to be added to .gitignore since only a source file (`server.js`) was added and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Docker-related (if Dockerfile exists)
+.dockerenv
+!Dockerfile*
+
+# Logs
+*.log
+```
