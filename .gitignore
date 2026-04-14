@@ -1,25 +1,4 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-
-# Temporary and backup files
-*.tmp
-*.bak
-*~
-```
-
-Wait, let me reconsider. The added file is `7124007e464c711c.tf` which appears to be a Terraform file, not a build artifact or temporary file that should be ignored. Since it's a source code file (Terraform configuration), it should not be in .gitignore.
-
-Actually, looking again at the file `7124007e464c711c.tf` - this looks like a potentially auto-generated or state-related terraform file based on the random hex name pattern. However, without more context showing this is definitely a build artifact, and since .tf files are typically source code, I'll reconsider.
-
-On second thought, this appears to be a source file (`.tf` is a Terraform configuration file), so it should not be ignored.
-
-Since only a source code file was added and no build artifacts, dependencies, or temp files were detected, the output should be empty.
-
-```
-
-
+# GraphQL operation files
+*.graphql
 ```
