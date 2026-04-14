@@ -1,0 +1,159 @@
+=== Protocol Buffers Profile Service ===
+
+Дата создания: Tue Apr 14 09:49:03 UTC 2026
+
+=== profile.proto ===
+syntax = "proto3";
+
+package profile;
+
+// Запрос профиля
+message ProfileRequest {
+  string user_id = 1;
+}
+
+// Профиль пользователя
+message Profile {
+  string user_id = 1;
+  string name = 2;
+  string email = 3;
+  int32 age = 4;
+  repeated string interests = 5;
+}
+
+// Ответ с профилем
+message ProfileResponse {
+  Profile profile = 1;
+  bool found = 2;
+}
+
+// Сервис для получения профиля
+service ProfileService {
+  rpc GetProfile(ProfileRequest) returns (ProfileResponse);
+}
+
+=== profile_server.py ===
+#!/usr/bin/env python3
+"""
+gRPC сервер для сервиса получения профиля пользователя.
+"""
+
+import grpc
+from concurrent import futures
+import profile_pb2
+import profile_pb2_grpc
+
+
+class ProfileServiceServicer(profile_pb2_grpc.ProfileServiceServicer):
+    """Реализация сервиса ProfileService."""
+
+    def GetProfile(self, request, context):
+        """Получить профиль пользователя по user_id."""
+        user_id = request.user_id
+
+        # Пример данных профиля (в реальном приложении - из БД)
+        profiles_db = {
+            "1": {
+                "user_id": "1",
+                "name": "Иван Иванов",
+                "email": "ivan@example.com",
+                "age": 30,
+                "interests": ["программирование", "спорт", "музыка"]
+            },
+            "2": {
+                "user_id": "2",
+                "name": "Мария Петрова",
+                "email": "maria@example.com",
+                "age": 25,
+                "interests": ["дизайн", "фотография"]
+            }
+        }
+
+        if user_id in profiles_db:
+            data = profiles_db[user_id]
+            profile = profile_pb2.Profile(
+                user_id=data["user_id"],
+                name=data["name"],
+                email=data["email"],
+                age=data["age"],
+                interests=data["interests"]
+            )
+            return profile_pb2.ProfileResponse(profile=profile, found=True)
+        else:
+            return profile_pb2.ProfileResponse(
+                profile=profile_pb2.Profile(),
+                found=False
+            )
+
+
+def serve():
+    """Запуск gRPC сервера."""
+    server = grpc.server(futures.ThreadPoolExecutor(max_workers=10))
+    profile_pb2_grpc.add_ProfileServiceServicer_to_server(
+        ProfileServiceServicer(), server
+    )
+    
+    port = "[::]:50051"
+    server.add_insecure_port(port)
+    server.start()
+    print(f"gRPC сервер запущен на порту {port}")
+    server.wait_for_termination()
+
+
+if __name__ == "__main__":
+    serve()
+
+=== profile_client.py ===
+#!/usr/bin/env python3
+"""
+Клиент для тестирования gRPC сервиса получения профиля.
+"""
+
+import grpc
+import profile_pb2
+import profile_pb2_grpc
+
+
+def get_profile(user_id):
+    """Получить профиль пользователя."""
+    with grpc.insecure_channel('localhost:50051') as channel:
+        stub = profile_pb2_grpc.ProfileServiceStub(channel)
+        request = profile_pb2.ProfileRequest(user_id=user_id)
+        response = stub.GetProfile(request)
+        return response
+
+
+def main():
+    """Тестирование сервиса."""
+    print("Тестирование gRPC сервиса профиля...\n")
+    
+    # Тест 1: Существующий пользователь
+    print("Запрос профиля для user_id='1':")
+    response = get_profile("1")
+    if response.found:
+        p = response.profile
+        print(f"  ID: {p.user_id}")
+        print(f"  Имя: {p.name}")
+        print(f"  Email: {p.email}")
+        print(f"  Возраст: {p.age}")
+        print(f"  Интересы: {', '.join(p.interests)}")
+    else:
+        print("  Профиль не найден")
+    
+    print()
+    
+    # Тест 2: Несуществующий пользователь
+    print("Запрос профиля для user_id='999':")
+    response = get_profile("999")
+    if response.found:
+        p = response.profile
+        print(f"  ID: {p.user_id}")
+        print(f"  Имя: {p.name}")
+    else:
+        print("  Профиль не найден (ожидаемо)")
+    
+    print("\nТестирование завершено!")
+
+
+if __name__ == "__main__":
+    main()
