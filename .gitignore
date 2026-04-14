@@ -1,18 +1,32 @@
-```
-# Script files
-*.sh
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
+*.rdx
+*.Rdx
+*.Rproj
+.Rprofile
+.Renviron
+.Rbuildignore
+*.so
+*.o
+*.dll
+*.dylib
+*.zip
 
-# Logs and temp files
+# Dependencies
+renv/
+packrat/
+
+# General ignores
 *.log
 *.tmp
 *.swp
-
-# Environment
+.DS_Store
+Thumbs.db
 .env
 .env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-```
+.env.*
