@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The only added file is `focus_adce2e91.vue`, which appears to be a Vue component source file and should not be ignored.
+```
+# Configuration and deployment files
+*.yaml
+*.yml
+```
