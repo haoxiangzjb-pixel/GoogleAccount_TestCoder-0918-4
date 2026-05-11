@@ -1,114 +1,65 @@
 ```
-# Build artifacts
-*.js
-*.jsx
-*.ts
-*.tsx
-*.css
-*.scss
-*.sass
-*.less
-*.min.*
-*.bundle.*
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
 node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
-*.temp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.gcov
-*.profdata
-
-# Distribution
+# Build directories
 dist/
 build/
 target/
-out/
-bin/
+.gradle/
 
 # Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
+*.so
 .Python
-env/
-venv/
+build/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.eggs/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
+venv/
+env/
+.python-version
 .pytest_cache/
 .mypy_cache/
+.coverage
+htmlcov/
 
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-*.nar
-target/
-.gradle/
-build/
-
-# C/C++ specific
-*.o
-*.a
-*.so
-*.dll
-*.exe
-*.out
-*.obj
-
-# Go specific
-*.exe
-*.test
-*.prof
-vendor/
-
-# Rust specific
-Cargo.lock
-target/
-
-# Ruby specific
-*.gem
-*.rbc
-.bundle/
-.vendor/
-
-# Compression
-*.zip
-*.tar.gz
-*.tgz
-*.tar.bz2
-*.tar.xz
-*.gz
-*.rar
-*.7z
-
-# OS generated
+# General
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
 ```
