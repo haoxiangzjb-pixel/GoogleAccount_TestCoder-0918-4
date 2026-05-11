@@ -1,13 +1,1 @@
-```
-# Temp files
-*.tmp
-*.swp
-*.swo
-
-# Docker-related (if Dockerfile exists)
-.dockerenv
-!Dockerfile*
-
-# Logs
-*.log
-```
+Nothing needs to be added to .gitignore since only Python source files (.py) were added and no build artifacts, dependencies, or temporary files are present in the changes.
