@@ -1,4 +1,4 @@
 ```
-# GraphQL related
-*.graphql
+# Compiled and build artifacts
+*.html
 ```
