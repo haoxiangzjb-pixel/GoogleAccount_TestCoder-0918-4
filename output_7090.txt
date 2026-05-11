@@ -1,0 +1,3 @@
+Dados processados pelas goroutines
+Comunicação via canal Go
+Arquivo gerado: output_7090.txt
