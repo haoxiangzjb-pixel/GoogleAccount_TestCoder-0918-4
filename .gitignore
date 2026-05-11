@@ -1,1 +1,6 @@
-Nothing needs to be added to .gitignore since only Python source files (.py) were added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# HTML files that appear to be generated/build artifacts
+pagina_semantica_*.html
+
+# Original rules preserved
+```
