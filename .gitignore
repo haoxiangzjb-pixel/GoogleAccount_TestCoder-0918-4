@@ -1,39 +1,44 @@
 ```
-# Build artifacts
-zig-cache/
-zig-out/
-*.zig.cache
-*.o
-*.obj
-*.a
-*.lib
-*.so
-*.dll
-*.dylib
-
-# Dependencies
-deps/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Ruby specific
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Editors
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*~
+
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Build artifacts
+*.o
+*.obj
+*.out
+*.so
+*.a
+*.dll
+*.exe
 
-# Original rules preserved
+# Dependencies
+vendor/bundle/
+.bundle/
+node_modules/
 ```
