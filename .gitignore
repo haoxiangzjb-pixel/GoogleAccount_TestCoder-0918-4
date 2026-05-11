@@ -1,42 +1,141 @@
 ```
-# Shell script backups
-*~
-*.bak
-*.backup
+# Compiled files
+*.csproj.user
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.lib
+*.so
+*.dylib
+*.a
 
-# Temporary files
-*.tmp
-*.temp
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Logs/
+MemoryCaptures/
+WebGLTemplates/
+*.unitypackage
 
-# Logs
-*.log
+# Visual Studio Code
+.vscode/
+
+# Visual Studio/Visual Studio for Mac
+*.userprefs
+.vs/
+*.pidb
+*.sln.docstates
+
+# Rider
+.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs
+*.log
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.pyc
-
-# Build artifacts
-dist/
-build/
-*.o
-*.obj
-*.out
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Package manager
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git stamps
+
+# Build results
+dist/
+build/
+target/
+*.gem
+*.war
+*.jar
+*.class
+*.o
+*.a
+*.obj
+
+# Testing
+*.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+coverage.xml
+*.gcda
+*.gcno
+
+# Temporary folders
+tmp/
+temp/
+.DS_Store?
+._*
+*~
+*.tmp
+*.bak
+*.swp
+*.swo
+*#
+.\#*
+.~*
+
+# Compressed archives
+*.7z
+*.rar
+*.gz
+*.tar
+*.zip
+*.bz2
+*.xz
+*.lz4
+*.zst
+
+# Configuration files
+config/
+.settings/
+.metadata/
+!.gitignore
+
+# Artifacts
+artifacts/
+output/
+bin/
+obj/
+
 ```
