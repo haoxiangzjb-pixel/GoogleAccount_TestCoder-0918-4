@@ -1,4 +1,23 @@
-archivo_prueba.txt
-datos_28303618.txt
-leer_guardar_aleatorio
-leer_guardar_aleatorio.f90
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+```
