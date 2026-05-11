@@ -1,81 +1,27 @@
 ```
-# Compiled files
+# Compiled and build artifacts
+*.beam
+*.app
+*.app.src
+ebin/
 *.o
 *.obj
-*.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.ENV/
-.ENV.local
-.env.*
-pip-log.txt
-pip-delete-this-directory.txt
+.rebar3/
+_erlang/
+rebar3
 
-# Build artifacts
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Testing
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-htmlcov/
-.tox/
-.nox/
-.cover/
-
-# IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
+
+# System files
 .DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Temp files
-*.tmp
-*.temp
-*.bak
-*.backup
-
-# OS
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 ```
