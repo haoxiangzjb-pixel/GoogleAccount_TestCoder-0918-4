@@ -1,1 +1,4 @@
-Nothing needs to be added to the .gitignore file based on the provided changes. The only file added is a PowerShell script (.ps1), which is a source file and should not be ignored. The existing .gitignore content does not need modification.
+```
+# Terraform files
+*.tf
+```
