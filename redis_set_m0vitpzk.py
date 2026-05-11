@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+"""Script to set a key-value pair in Redis."""
+
+import redis
+
+# Connect to Redis server (adjust host, port, and password as needed)
+r = redis.Redis(host='localhost', port=6379, db=0)
+
+# Set a key-value pair
+key = "my_key"
+value = "my_value"
+r.set(key, value)
+
+print(f"Set '{key}' = '{value}' in Redis")
