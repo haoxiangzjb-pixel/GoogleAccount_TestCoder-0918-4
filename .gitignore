@@ -1,1 +1,114 @@
-(empty)
+```
+# Build artifacts
+*.js
+*.jsx
+*.ts
+*.tsx
+*.css
+*.scss
+*.sass
+*.less
+*.min.*
+*.bundle.*
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcov
+*.profdata
+
+# Distribution
+dist/
+build/
+target/
+out/
+bin/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.nox/
+.pytest_cache/
+.mypy_cache/
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+target/
+.gradle/
+build/
+
+# C/C++ specific
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.obj
+
+# Go specific
+*.exe
+*.test
+*.prof
+vendor/
+
+# Rust specific
+Cargo.lock
+target/
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.vendor/
+
+# Compression
+*.zip
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tar.xz
+*.gz
+*.rar
+*.7z
+
+# OS generated
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+```
