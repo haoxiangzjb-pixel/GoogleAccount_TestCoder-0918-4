@@ -1,1 +1,38 @@
-Nothing needs to be added to .gitignore since only a Python source file was added and no build artifacts, dependencies, or temporary files were included in the changes.
+```
+# Compiled files
+*.o
+*.obj
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.p_o
+
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+cabal-dev/
+*.o-boot
+*.hi-boot
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
