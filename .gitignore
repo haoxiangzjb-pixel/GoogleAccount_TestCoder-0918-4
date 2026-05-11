@@ -1,25 +1,57 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-
-# Temporary and backup files
+# Temporary files
 *.tmp
-*.bak
-*~
-```
+*.swp
+*.swo
 
-Wait, let me reconsider. The added file is `7124007e464c711c.tf` which appears to be a Terraform file, not a build artifact or temporary file that should be ignored. Since it's a source code file (Terraform configuration), it should not be in .gitignore.
+# Logs
+*.log
 
-Actually, looking again at the file `7124007e464c711c.tf` - this looks like a potentially auto-generated or state-related terraform file based on the random hex name pattern. However, without more context showing this is definitely a build artifact, and since .tf files are typically source code, I'll reconsider.
+# Environment variables
+.env
+.env.local
+*.env.*
 
-On second thought, this appears to be a source file (`.tf` is a Terraform configuration file), so it should not be ignored.
+# IDE specific
+.vscode/
+.idea/
 
-Since only a source code file was added and no build artifacts, dependencies, or temp files were detected, the output should be empty.
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.tox/
+.cover/
 
-```
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
+# Build outputs
+dist/
+build/
+target/
+out/
+coverage/
 
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
